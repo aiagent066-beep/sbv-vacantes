@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-11-27",
- "actualizado_en": "2026-11-27T20:15:53Z",
+ "actualizado": "2026-11-28",
+ "actualizado_en": "2026-11-28T19:05:54Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-11-27T20:15:21Z",
-  "fin": "2026-11-27T20:15:53Z",
-  "nuevas": 3,
-  "setter": 3,
-  "closer": 0
+  "inicio": "2026-11-28T19:05:12Z",
+  "fin": "2026-11-28T19:05:54Z",
+  "nuevas": 2,
+  "setter": 0,
+  "closer": 2
  },
  "vacantes": [
+  {
+   "id": "worklatam-closer-nebraska-elite-cleaning-limpieza-residen",
+   "tipo": "closer",
+   "titulo": "Ventas telefónicas bilingües: cotiza y agenda limpiezas, más atención al cliente y operaciones",
+   "empresa": "Nebraska Elite Cleaning (limpieza residencial, EE.UU.)",
+   "ubicacion": "Remoto · LATAM (la oferta pide indicar tu país al aplicar)",
+   "pago": "$1,000 USD/mes (turno vespertino); $1,000–$1,250 USD/mes (turno día/fin de semana)",
+   "horario": "Turno 1: domingo a viernes, 4:30–10:00 PM CT (~33 h/sem; las primeras 3–4 semanas de capacitación son de 1:00–10:00 PM CT, dom–jue). Turno 2: jueves a lunes, 8:00 AM–5:00 PM CT (40 h/sem)",
+   "idioma": "Inglés y español fluidos",
+   "requisitos": "Experiencia en ventas por teléfono o atención al cliente, ojalá con clientes de EE.UU., además de internet estable y diadema. Se aplica por correo con un video de 2–3 minutos (Loom o similar) que responda las preguntas del anuncio; sin video no se considera.",
+   "alerta": "Rol mixto: ventas inbound, atención al cliente y despacho, no es closer puro. Sueldo fijo bajo. La página no confirma explícitamente que acepte toda LATAM, pero está publicada en workLATAM",
+   "publicada": "2026-11-27",
+   "link": "https://worklatam.com/jobs/834335247-bilingual-sales-customer-service-operations-va-english-spanish-remote",
+   "fuente": "workLATAM",
+   "agregada": "2026-11-28"
+  },
   {
    "id": "weremoto-setter-south-cliente-de-ee-uu-de-servicios-para",
    "tipo": "setter",
@@ -25,6 +41,22 @@
    "link": "https://www.weremoto.com/job-posts/id-part-time-sales-representative-b2c-south",
    "fuente": "WeRemoto",
    "agregada": "2026-11-27"
+  },
+  {
+   "id": "weremoto-closer-cloudbeds-software-para-la-industria-hot",
+   "tipo": "closer",
+   "titulo": "Sales Director hunter (software hotelero): cierra hoteles independientes y grupos",
+   "empresa": "Cloudbeds (software para la industria hotelera)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "No publicado",
+   "horario": "No especificado",
+   "idioma": "Inglés y español obligatorios",
+   "requisitos": "Mínimo 5 años en ventas consultivas de alto rendimiento, con experiencia vendiendo a hoteles y manejando Salesforce. Genera y cierra su propio pipeline sin apoyo de SDRs; se aplica desde el enlace de Greenhouse que aparece en la página.",
+   "alerta": "Perfil senior (director, 5+ años). Necesitas autorización legal para trabajar en tu país de residencia; sin patrocinio de visa",
+   "publicada": "2026-11-26",
+   "link": "https://www.weremoto.com/job-posts/id-sales-director-cloudbeds",
+   "fuente": "WeRemoto",
+   "agregada": "2026-11-28"
   },
   {
    "id": "weremoto-closer-sagan-recruitment-cliente-en-ee-uu-con-c",
@@ -1239,22 +1271,6 @@
    "alerta": "",
    "publicada": "2026-10-15",
    "link": "https://www.weremoto.com/job-posts/id-appointment-setter-my-hero-va",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
-  },
-  {
-   "id": "weremoto-closer-pavago-charter",
-   "tipo": "closer",
-   "titulo": "Closer de vuelos privados (Charter Sales Executive)",
-   "empresa": "Pavago (cliente de aviación privada de lujo)",
-   "ubicacion": "Remoto · México, Colombia, Argentina y República Dominicana",
-   "pago": "Base + comisiones sin límite (monto no publicado)",
-   "horario": "Full time, preferencia por horario del Este",
-   "idioma": "Inglés excelente",
-   "requisitos": "Experiencia en ventas consultivas o de alto valor. Convertir consultas calificadas en reservas",
-   "alerta": "",
-   "publicada": "2026-10-13",
-   "link": "https://www.weremoto.com/job-posts/id-charter-sales-executive-pavago",
    "fuente": "WeRemoto",
    "agregada": "2026-10-27"
   }
