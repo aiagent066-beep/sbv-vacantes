@@ -1,15 +1,47 @@
 {
- "actualizado": "2026-11-30",
- "actualizado_en": "2026-12-01T00:19:54Z",
+ "actualizado": "2026-12-02",
+ "actualizado_en": "2026-12-02T09:22:30Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-01T00:19:07Z",
-  "fin": "2026-12-01T00:19:54Z",
-  "nuevas": 4,
-  "setter": 0,
-  "closer": 4
+  "inicio": "2026-12-02T09:21:55Z",
+  "fin": "2026-12-02T09:22:30Z",
+  "nuevas": 2,
+  "setter": 1,
+  "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-abuddi-software-de-reservas-y-notas-de-c",
+   "tipo": "closer",
+   "titulo": "Closer bilingüe de software para salones: prospecta por llamada, hace demos y cierra suscripciones",
+   "empresa": "Abuddi (software de reservas y notas de clientes para salones, spas y barberías independientes de EE.UU.)",
+   "ubicacion": "Remoto · solo México o Colombia",
+   "pago": "$100 USD una vez por cada tienda nueva verificada, después de su segundo mes pagado. Sin tope, sin sueldo base ni retainer",
+   "horario": "No especificado",
+   "idioma": "Inglés y español (bilingüe; la postulación es en inglés)",
+   "requisitos": "Debes encontrar y llamar a dueños de negocios en EE.UU., hacer demos, cerrar suscripciones y dar seguimiento hasta el segundo mes pagado. Postulas por correo en inglés: dices dónde vives, describes dos ventas comparables que cerraste tú y envías una muestra de voz con tu apertura de llamada.",
+   "alerta": "Solo comisión, sin sueldo base; el pago llega meses después del cierre. Aplicación por correo Gmail: verifica la empresa antes de compartir datos",
+   "publicada": "2026-12-01",
+   "link": "https://www.weremoto.com/job-posts/id-bilingual-sales-closer-for-abuddi-remote-mexico-or-colombia-abuddi",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-02"
+  },
+  {
+   "id": "weremoto-setter-pro-roofing-inspection-inspeccion-de-tec",
+   "tipo": "setter",
+   "titulo": "Cold caller remoto: llama a propietarios en EE.UU. y agenda inspecciones de techo gratis",
+   "empresa": "Pro Roofing Inspection (inspección de techos, EE.UU.)",
+   "ubicacion": "Remoto · México (medio tiempo)",
+   "pago": "$30 USD por cada cita que se presente. Solo comisión, pago cada lunes",
+   "horario": "No especificado (medio tiempo)",
+   "idioma": "Inglés americano conversacional y español mexicano",
+   "requisitos": "Llamas a propietarios de vivienda en EE.UU. con un guion que te dan y agendas inspecciones gratuitas; solo se paga la cita que se presenta. Necesitas computadora e internet estable; se aplica con un formulario de 2 minutos en la web de la empresa.",
+   "alerta": "Solo comisión, sin sueldo base. Contacto por Telegram, WhatsApp y correo Gmail personal: verifica la empresa antes de compartir datos",
+   "publicada": "2026-12-01",
+   "link": "https://www.weremoto.com/job-posts/id-agente-de-llamadas-remoto-cold-caller---ingles-americano-y-espanol-mexicano-pro-roofing-inspection",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-02"
+  },
   {
    "id": "weremoto-closer-travelpal-concierge-con-ia-para-empresas",
    "tipo": "closer",
@@ -1271,38 +1303,6 @@
    "alerta": "Pago por hora muy bajo; la mayor parte del ingreso depende de comisiones. Poca información pública de la empresa: verifícala antes de compartir datos.",
    "publicada": "2026-10-20",
    "link": "https://www.weremoto.com/job-posts/id-remote-solar-appointment-setter-us-homeowners-english-spartan-solar",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
-  },
-  {
-   "id": "jobgether-setter-valutico-sdr-vdr",
-   "tipo": "setter",
-   "titulo": "SDR outbound: agenda reuniones para software de due diligence (M&A)",
-   "empresa": "Valutico (SaaS de valoración de empresas)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "Sueldo base competitivo + comisión sin tope (montos no publicados)",
-   "horario": "Tiempo completo · horario no especificado",
-   "idioma": "Inglés fluido",
-   "requisitos": "Prospección por llamada, email y LinkedIn a firmas de M&A para agendar reuniones a los Account Executives. Piden 1–3 años de SDR/ventas B2B SaaS y experiencia con data rooms o software de due diligence.",
-   "alerta": "Perfil con experiencia en SaaS/M&A",
-   "publicada": "2026-10-16",
-   "link": "https://jobgether.com/offer/6a99766e0875ca77c4c26391-sales-development-representative-sdr---virtual-data-rooms-latam",
-   "fuente": "Jobgether",
-   "agregada": "2026-10-28"
-  },
-  {
-   "id": "weremoto-closer-interdependence-seo",
-   "tipo": "closer",
-   "titulo": "Closer senior de servicios SEO (Senior Account Executive)",
-   "empresa": "Interdependence",
-   "ubicacion": "100% remoto (países no especificados)",
-   "pago": "USD 120,000–150,000/año de base, OTE USD 155,000–185,000",
-   "horario": "Full time · 4–5 llamadas de Zoom al día con leads calificados",
-   "idioma": "Inglés",
-   "requisitos": "Experiencia cerrando contratos de USD 3,000–15,000/mes y 5–8 cierres al mes. Sin prospección ni llamadas en frío",
-   "alerta": "Perfil senior",
-   "publicada": "2026-10-16",
-   "link": "https://www.weremoto.com/job-posts/id-senior-account-executive-seo-sales-interdependence",
    "fuente": "WeRemoto",
    "agregada": "2026-10-27"
   }
