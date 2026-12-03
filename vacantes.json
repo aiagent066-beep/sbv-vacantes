@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-02",
- "actualizado_en": "2026-12-02T09:22:30Z",
+ "actualizado": "2026-12-03",
+ "actualizado_en": "2026-12-03T13:47:51Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-02T09:21:55Z",
-  "fin": "2026-12-02T09:22:30Z",
-  "nuevas": 2,
+  "inicio": "2026-12-03T13:47:20Z",
+  "fin": "2026-12-03T13:47:51Z",
+  "nuevas": 1,
   "setter": 1,
-  "closer": 1
+  "closer": 0
  },
  "vacantes": [
+  {
+   "id": "worklatam-com-setter-medspamax-patient-pros-marketing-y-call",
+   "tipo": "setter",
+   "titulo": "Setter por llamada: agenda consultas de implantes dentales con leads nuevos",
+   "empresa": "Medspamax / Patient Pros (marketing y call center para clínicas dentales de EE.UU.)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "$6/hora base (aprox. $1,040/mes) + $20 por cada cita que asiste; ingreso objetivo $1,500–$2,000/mes",
+   "horario": "Lunes a viernes, 9:00–18:00 hora de Montaña (EE.UU.)",
+   "idioma": "Inglés fluido (hablado, trato con pacientes de EE.UU.); español es un plus",
+   "requisitos": "Mínimo 1 año en llamadas salientes, appointment setting o ventas internas; llamas a cada lead nuevo en menos de 5 minutos, calificas y agendas en GoHighLevel. Postulas en worklatam y envías un audio o video de 60 segundos al correo indicado en el anuncio.",
+   "alerta": "Pago base bajo (contrato independiente con 90 días de prueba); inicio 1 dic 2026; deben completar capacitación HIPAA",
+   "publicada": "2026-12-01",
+   "link": "https://worklatam.com/jobs/840897636-call-center-agent",
+   "fuente": "worklatam.com",
+   "agregada": "2026-12-03"
+  },
   {
    "id": "weremoto-closer-abuddi-software-de-reservas-y-notas-de-c",
    "tipo": "closer",
