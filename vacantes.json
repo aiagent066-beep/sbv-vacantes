@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-07",
- "actualizado_en": "2026-12-08T00:45:10Z",
+ "actualizado": "2026-12-08",
+ "actualizado_en": "2026-12-08T22:37:33Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-08T00:44:23Z",
-  "fin": "2026-12-08T00:45:10Z",
-  "nuevas": 4,
-  "setter": 2,
-  "closer": 2
+  "inicio": "2026-12-08T22:36:39Z",
+  "fin": "2026-12-08T22:37:33Z",
+  "nuevas": 2,
+  "setter": 1,
+  "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-aingo-aingo-llc-agentes-de-voz-con-ia-pa",
+   "tipo": "closer",
+   "titulo": "Ventas y soporte para startup de IA: demos por video a administradores de propiedades de EE.UU. y cierre de contratos",
+   "empresa": "aiNGo (Aingo LLC; agentes de voz con IA para empresas de administración de propiedades en EE.UU.)",
+   "ubicacion": "Remoto · Colombia, Sudamérica y Centroamérica",
+   "pago": "USD $700 - $900 por mes más comisión",
+   "horario": "9:00 AM–5:00 PM hora del Este de EE.UU. (ET)",
+   "idioma": "Inglés fluido y profesional (español es un plus)",
+   "requisitos": "2+ años en ventas, éxito del cliente o soporte, de preferencia con clientes de EE.UU. o software. Hace demos por video, da seguimiento a leads entrantes y solicitudes de demo, y lleva al cliente de la primera llamada a la firma. También incorpora clientes nuevos y da soporte. Se aplica por correo a info@aingo.ai con CV en inglés y un video o audio de 1–2 minutos.",
+   "alerta": "Rol mixto: ventas/cierre más onboarding y soporte al cliente. Sueldo base bajo. Se aplica por correo directo: verifica la empresa antes de compartir datos.",
+   "publicada": "2026-12-08",
+   "link": "https://www.weremoto.com/job-posts/id-sales-customer-support-specialist-aingo",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-08"
+  },
   {
    "id": "weremoto-setter-pavago-cliente-de-ee-uu-de-servicios-de",
    "tipo": "setter",
@@ -105,6 +121,22 @@
    "link": "https://worklatam.com/jobs/849419410-remote-booking-rep-inbound-and-outbound-calls-|-jt-junk-solutions",
    "fuente": "workLATAM",
    "agregada": "2026-12-05"
+  },
+  {
+   "id": "freehire-aviso-de-hi-setter-hirelatam-para-una-empresa-de-ee-uu-de-r",
+   "tipo": "setter",
+   "titulo": "Lead Setter remoto: califica propietarios y agenda citas de diseño en casa (remodelación de baños)",
+   "empresa": "HireLATAM, para una empresa de EE.UU. de remodelación de baños (nombre no publicado)",
+   "ubicacion": "Remoto · LATAM (Argentina, Bolivia, Brasil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, México, Nicaragua, Panamá, Paraguay, Perú, Uruguay, Venezuela y otros)",
+   "pago": "USD $1,600/mes de sueldo base",
+   "horario": "Lunes a viernes, 8:00 AM–5:00 PM hora del Pacífico de EE.UU. (PT)",
+   "idioma": "Inglés C1/C2",
+   "requisitos": "1+ año en appointment setting, ventas telefónicas o call center, y manejo de CRM (Salesforce, Hatch, RingCentral, HubSpot o GoHighLevel). Llamadas salientes y entrantes, SMS de respuesta rápida y verificación previa de zona y propiedad. Para aplicar hay que subir una grabación de voz o video de 30+ segundos en inglés y responder preguntas eliminatorias.",
+   "alerta": "Sueldo fijo sin comisión publicada. Solo para residentes en LATAM. Grabación en inglés obligatoria y máximo 3 postulaciones por persona. Fecha confirmada en un agregador (freehire.me); el aviso original está en Recruiterflow de HireLATAM.",
+   "publicada": "2026-12-03",
+   "link": "https://freehire.me/jobs/remote-lead-setter-hirelatam-vud5vyfr",
+   "fuente": "freehire (aviso de HireLATAM)",
+   "agregada": "2026-12-08"
   },
   {
    "id": "remotive-setter-winning-assistants-cliente-spa-medico-es",
@@ -1321,22 +1353,6 @@
    "link": "https://worklatam.com/jobs/779703028-president",
    "fuente": "workLATAM",
    "agregada": "2026-10-31"
-  },
-  {
-   "id": "weremoto-setter-ignitvio-sdr",
-   "tipo": "setter",
-   "titulo": "SDR de cold calling (agenda reuniones para clientes de EE.UU.)",
-   "empresa": "Ignitvio",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "USD 1,500–2,500/mes de base + comisión por cada reunión aprobada (hasta USD 1,500–2,500 extra con 15–20 reuniones)",
-   "horario": "Horario laboral de EE.UU. (ET, CT o PT según la cuenta)",
-   "idioma": "Inglés fluido",
-   "requisitos": "Experiencia comprobable en cold calling, idealmente al mercado de EE.UU. Buen manejo de objeciones y de gatekeepers",
-   "alerta": "",
-   "publicada": "2026-10-23",
-   "link": "https://www.weremoto.com/job-posts/id-head-of-talent-acquisition-hr-ignitvio",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
   }
  ]
 }
