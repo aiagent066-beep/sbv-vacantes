@@ -1,15 +1,63 @@
 {
- "actualizado": "2026-12-08",
- "actualizado_en": "2026-12-08T22:37:33Z",
+ "actualizado": "2026-12-09",
+ "actualizado_en": "2026-12-10T01:43:07Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-08T22:36:39Z",
-  "fin": "2026-12-08T22:37:33Z",
-  "nuevas": 2,
+  "inicio": "2026-12-10T01:42:24Z",
+  "fin": "2026-12-10T01:43:07Z",
+  "nuevas": 3,
   "setter": 1,
-  "closer": 1
+  "closer": 2
  },
  "vacantes": [
+  {
+   "id": "freehire-torre-closer-salesrx-5d-scale-lab-llc-sistemas-de-ven",
+   "tipo": "closer",
+   "titulo": "Closer high ticket B2B + cold caller (instalación de sistema de ventas de USD 15,000)",
+   "empresa": "SalesRx / 5D Scale Lab LLC (sistemas de ventas B2B para dueños de negocios de servicios, Jacksonville, FL)",
+   "ubicacion": "Remoto · LATAM (Argentina, Colombia, México, Perú, Chile, Rep. Dominicana y otros)",
+   "pago": "Sin sueldo base; 100% comisión: 20% ($3,000) en ventas propias cerradas, 10% ($1,500) en leads entregados, 5% ($750) en llamadas agendadas por el equipo; bono de $500 si el cliente de auditoría compra la instalación en 60 días",
+   "horario": "Horario laboral de EE.UU. (zona horaria exacta no especificada)",
+   "idioma": "Inglés C1 (fluido)",
+   "requisitos": "Experiencia comprobada cerrando ventas B2B o high ticket y historial de ventas documentado. Haces auditorías de venta a dueños de negocios de $1M–$20M, gestionas leads en el CRM y generas tus propios acuerdos. Se aplica desde el botón de la ficha de freehire (publicación original en Torre).",
+   "alerta": "Solo comisión, sin sueldo base; la comisión se paga después de que vence el plazo de reembolso del cliente",
+   "publicada": "2026-12-09",
+   "link": "https://freehire.me/jobs/high-ticket-closer-cold-caller-salesrx-4ue52aaa",
+   "fuente": "freehire (Torre)",
+   "agregada": "2026-12-09"
+  },
+  {
+   "id": "worklatam-setter-4-pillar-funding-financiamiento-para-peq",
+   "tipo": "setter",
+   "titulo": "Cold caller a pequeños negocios: llamadas en frío con transferencia en vivo",
+   "empresa": "4 Pillar Funding (financiamiento para pequeños negocios, EE.UU.)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "$6 - $12 / hora (publicado como $6/hr + $20 por cada transferencia en vivo)",
+   "horario": "Lunes a viernes, 9:30 AM - 6:00 PM EST",
+   "idioma": "Inglés (nivel no especificado)",
+   "requisitos": "Llamadas en frío a pequeñas empresas para pasar interesados en vivo al equipo de ventas. El anuncio es muy corto y no detalla experiencia requerida; se aplica con el botón Easy Apply de workLATAM.",
+   "alerta": "Pago por hora muy bajo; anuncio con pocos detalles (verifica la empresa antes de compartir datos)",
+   "publicada": "2026-12-09",
+   "link": "https://worklatam.com/jobs/858768192-cold-calling-small-business",
+   "fuente": "workLATAM",
+   "agregada": "2026-12-09"
+  },
+  {
+   "id": "worklatam-closer-ghiringhelli-marketing-agencia-de-market",
+   "tipo": "closer",
+   "titulo": "Account Executive B2B de ciclo completo: cierra contratos de marketing con leads entrantes",
+   "empresa": "Ghiringhelli Marketing (agencia de marketing digital en California; división Wedding Venue Marketing)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "$1,500 - $2,000 USD/mes de base + comisiones",
+   "horario": "Horario laboral de EE.UU. (zona horaria exacta no especificada); tiempo completo",
+   "idioma": "Inglés avanzado (hablado y escrito excelente)",
+   "requisitos": "Mínimo 3 años de ventas B2B, historial cerrando contratos recurrentes y experiencia vendiendo a dueños de negocios de EE.UU. (marketing digital es preferible). Llevas todo el ciclo: contactas leads entrantes, agendas, haces llamadas de descubrimiento, presentas auditorías y cierras. Se postula con CV y un video corto respondiendo 5 preguntas.",
+   "alerta": "Perfil senior: piden cifras de cierre y el anuncio aclara que NO buscan setters",
+   "publicada": "2026-12-08",
+   "link": "https://worklatam.com/jobs/856396801-full-cycle-b2b-account-executive-digital-marketing-agency",
+   "fuente": "workLATAM",
+   "agregada": "2026-12-09"
+  },
   {
    "id": "weremoto-closer-aingo-aingo-llc-agentes-de-voz-con-ia-pa",
    "tipo": "closer",
@@ -1321,38 +1369,6 @@
    "link": "https://worklatam.com/jobs/781480278-cold-caller-+-lead-manager-us-real-estate-remote-full-time",
    "fuente": "workLATAM",
    "agregada": "2026-10-28"
-  },
-  {
-   "id": "worklatam-setter-solar-connect-energia-solar-ee-uu",
-   "tipo": "setter",
-   "titulo": "Setter de citas solares con leads tibios (sin llamadas en frío)",
-   "empresa": "Solar Connect (energía solar, EE.UU.)",
-   "ubicacion": "Remoto · Mundial (LATAM incluido)",
-   "pago": "$5 USD/hora + comisión por desempeño",
-   "horario": "Tiempo completo, en horario laboral de EE.UU. (zona horaria no especificada)",
-   "idioma": "Inglés fluido (pronunciación clara)",
-   "requisitos": "Llamas a propietarios en EE.UU. que ya mostraron interés, los calificas y agendas consultas solares, y actualizas el CRM. Experiencia en call center o setting suma. Debes aplicar en el sitio de la empresa y subir una muestra de audio en inglés; si aplicas solo desde el portal, no te consideran.",
-   "alerta": "Pago base bajo ($5/h). Fecha aproximada (la página dice 'hace 1 semana'). La postulación es obligatoria en su sitio web con audio.",
-   "publicada": "2026-10-24",
-   "link": "https://worklatam.com/jobs/779440121-remote-solar-appointment-setter-warm-leads",
-   "fuente": "workLATAM",
-   "agregada": "2026-10-31"
-  },
-  {
-   "id": "worklatam-setter-joo-kwon-clinica-dental-ee-uu",
-   "tipo": "setter",
-   "titulo": "Setter de consultas gratis de implantes dentales (medio tiempo)",
-   "empresa": "Joo Kwon (clínica dental, EE.UU.)",
-   "ubicacion": "Remoto · publicado en workLATAM (país no especificado)",
-   "pago": "$8 - $12 / hora",
-   "horario": "Medio tiempo; horario no especificado",
-   "idioma": "Inglés casi nativo",
-   "requisitos": "Llamas a leads para agendar consultas gratuitas de implantes dentales y les das seguimiento antes y después de la cita. Se postula desde el botón Apply de workLATAM; la etiqueta del anuncio menciona CRM y GoHighLevel.",
-   "alerta": "Anuncio con muy poca información y título confuso ('president'): verifica la empresa antes de compartir datos. Fecha aproximada ('hace 1 semana').",
-   "publicada": "2026-10-24",
-   "link": "https://worklatam.com/jobs/779703028-president",
-   "fuente": "workLATAM",
-   "agregada": "2026-10-31"
   }
  ]
 }
