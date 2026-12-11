@@ -1,15 +1,47 @@
 {
- "actualizado": "2026-12-09",
- "actualizado_en": "2026-12-10T01:43:07Z",
+ "actualizado": "2026-12-10",
+ "actualizado_en": "2026-12-11T04:41:52Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-10T01:42:24Z",
-  "fin": "2026-12-10T01:43:07Z",
-  "nuevas": 3,
+  "inicio": "2026-12-11T04:41:17Z",
+  "fin": "2026-12-11T04:41:52Z",
+  "nuevas": 2,
   "setter": 1,
-  "closer": 2
+  "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-pavago-cliente-de-ee-uu-del-sector-educa",
+   "tipo": "closer",
+   "titulo": "Inside Sales bilingüe: cierra inscripciones a programas de capacitación por teléfono",
+   "empresa": "Pavago (cliente de EE.UU. del sector educación/capacitación profesional; nombre no publicado)",
+   "ubicacion": "Remoto · Colombia, México, Costa Rica, Honduras, Argentina y Perú",
+   "pago": "No publicado",
+   "horario": "Tiempo completo, horario laboral de EE.UU. (zona horaria no especificada)",
+   "idioma": "Inglés y español fluidos",
+   "requisitos": "2+ años en inside sales, admisiones/enrollment o telventas, con experiencia comprobable cerrando ventas por teléfono y manejo de CRM. Atiendes llamadas de interesados, das seguimiento por teléfono/correo/SMS y cierras la inscripción, idealmente en la primera llamada. Se aplica por Workable de Pavago.",
+   "alerta": "Verifica el alcance antes de aplicar: en el listado de WeRemoto la descripción mostrada era de ciclo completo B2B (México, Colombia, Brasil, Costa Rica), distinta a la de la página de detalle (inscripciones educativas). El anuncio no publica pago.",
+   "publicada": "2026-12-10",
+   "link": "https://www.weremoto.com/job-posts/id-inside-sales-representative-pavago",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-10"
+  },
+  {
+   "id": "weremoto-setter-mr-task-software-para-administradores-de",
+   "tipo": "setter",
+   "titulo": "Llamadas en frío a contratistas de servicios para el hogar: califica y los lleva al onboarding",
+   "empresa": "Mr Task (software para administradores de propiedades y contratistas de servicios del hogar, EE.UU.)",
+   "ubicacion": "Remoto · LATAM (sin restricción de región)",
+   "pago": "No publicado",
+   "horario": "Tiempo completo en horario laboral de EE.UU.; el turno exacto y la zona horaria se acuerdan al contratar",
+   "idioma": "Inglés fluido (oral y escrito)",
+   "requisitos": "Experiencia en llamadas salientes, ventas o appointment setting con calificación por teléfono. Llamas a contratistas de EE.UU., explicas la oferta, manejas objeciones y los guías hasta completar el onboarding. Se aplica por HRM, con 3 evaluaciones, una llamada de práctica y 8 respuestas escritas enviadas por correo.",
+   "alerta": "Rol más cercano a captación/onboarding de contratistas que a agendar citas o cerrar ventas puras. No publica pago. Proceso de selección largo.",
+   "publicada": "2026-12-10",
+   "link": "https://www.weremoto.com/job-posts/id-contractor-acquisition-specialist-outbound-calls-mr-task",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-10"
+  },
   {
    "id": "freehire-torre-closer-salesrx-5d-scale-lab-llc-sistemas-de-ven",
    "tipo": "closer",
@@ -1353,22 +1385,6 @@
    "link": "https://www.weremoto.com/job-posts/id-b2b-sales-representative-product-forge",
    "fuente": "WeRemoto",
    "agregada": "2026-10-27"
-  },
-  {
-   "id": "worklatam-setter-mmc-home-solutions-cold-caller",
-   "tipo": "setter",
-   "titulo": "Cold caller para inversionista inmobiliario: califica vendedores y los pasa al dueño",
-   "empresa": "MMC Home Solutions (compra de casas en EE.UU.)",
-   "ubicacion": "Remoto · residir en LATAM",
-   "pago": "USD 1,600/mes + USD 750 por trato cerrado (USD 1,000 desde el 3.er trato del mes); primeros 30 días de prueba pagada a USD 300/semana",
-   "horario": "Lunes a viernes, 10:00 am–7:00 pm (hora del Este, EE.UU.)",
-   "idioma": "Inglés claro y natural",
-   "requisitos": "Llamar cada día a una lista de ~50 propietarios, atender llamadas inbound, calificar y entregar 2 leads listos por día al dueño. Piden experiencia real haciendo cold calling a propietarios para un inversionista de EE.UU.; se aplica por correo con el asunto \"Two Jobs In One\".",
-   "alerta": "",
-   "publicada": "2026-10-25",
-   "link": "https://worklatam.com/jobs/781480278-cold-caller-+-lead-manager-us-real-estate-remote-full-time",
-   "fuente": "workLATAM",
-   "agregada": "2026-10-28"
   }
  ]
 }
