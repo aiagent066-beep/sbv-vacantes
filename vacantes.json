@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-10",
- "actualizado_en": "2026-12-11T04:41:52Z",
+ "actualizado": "2026-12-11",
+ "actualizado_en": "2026-12-12T04:28:52Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-11T04:41:17Z",
-  "fin": "2026-12-11T04:41:52Z",
-  "nuevas": 2,
+  "inicio": "2026-12-12T04:28:24Z",
+  "fin": "2026-12-12T04:28:52Z",
+  "nuevas": 1,
   "setter": 1,
-  "closer": 1
+  "closer": 0
  },
  "vacantes": [
+  {
+   "id": "vacantes-remotas-ori-setter-gxa-ventas-de-servicios-de-ti-b2b",
+   "tipo": "setter",
+   "titulo": "Setter B2B por llamadas en frío: agenda reuniones para ventas de TI (mín. 100 llamadas/día)",
+   "empresa": "GXA (ventas de servicios de TI B2B)",
+   "ubicacion": "Remoto · México (contrato freelance en México)",
+   "pago": "No publicado",
+   "horario": "No especificado",
+   "idioma": "Inglés americano nativo (llamadas con prospectos de EE.UU.)",
+   "requisitos": "Experiencia en cold calling B2B y manejo de HubSpot. Debe hacer al menos 100 llamadas al día y agendar mínimo 3 citas calificadas por semana (presenciales o por Zoom, no cuentan las citas por teléfono). Se aplica desde el enlace de Workable que aparece en la ficha.",
+   "alerta": "Solo para residentes en México; exige inglés nativo y 100 llamadas diarias; pago no publicado; la fecha 2026-12-11 es la de publicación en Vacantes Remotas (el anuncio original es de Workable)",
+   "publicada": "2026-12-11",
+   "link": "https://www.vacantesremotas.com/vacantes/ejecutivo-de-prospeccion-y-agendamiento-de-citas-b2b-en-tecnologia",
+   "fuente": "Vacantes Remotas (origen: Workable)",
+   "agregada": "2026-12-11"
+  },
   {
    "id": "weremoto-closer-pavago-cliente-de-ee-uu-del-sector-educa",
    "tipo": "closer",
@@ -1321,70 +1337,6 @@
    "link": "https://remotive.com/remote/jobs/sales/high-ticket-b2b-sales-contractor-6368998",
    "fuente": "Remotive",
    "agregada": "2026-11-03"
-  },
-  {
-   "id": "weremoto-setter-abogado-lesiones-hank",
-   "tipo": "setter",
-   "titulo": "Appointment Setter para abogado de accidentes",
-   "empresa": "Hank Choftonion (abogado de lesiones personales, EE.UU.)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "USD 1,400/mes fijo (Wise, Payoneer o cripto). Meta: 40 citas realizadas al mes",
-   "horario": "5 días a la semana, 8am–5pm hora del Pacífico. Sábado y domingo deben ser parte de tus días",
-   "idioma": "Inglés C1 o superior",
-   "requisitos": "Experiencia comprobable en ventas y manejo de objeciones. Se aplica por correo y se pide una nota de voz de 60–90 segundos en inglés",
-   "alerta": "Reclutador con correo personal: verifica la empresa antes de compartir datos",
-   "publicada": "2026-10-26",
-   "link": "https://www.weremoto.com/job-posts/id-remote-appointment-setter-fluent-english-sales-hank-choftonion",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
-  },
-  {
-   "id": "weremoto-setter-interdependence-sdr-inbound",
-   "tipo": "setter",
-   "titulo": "SDR inbound: califica leads y agenda reuniones (agencia de PR y marketing)",
-   "empresa": "Interdependence (agencia de relaciones públicas y marketing)",
-   "ubicacion": "Remoto · Mundial (incluye LATAM)",
-   "pago": "No publicado",
-   "horario": "Tiempo completo; horario no especificado",
-   "idioma": "Español; excelente comunicación escrita y verbal",
-   "requisitos": "Más de 3 años en desarrollo de ventas, atención al cliente o manejo de leads inbound; experiencia con CRM (Salesforce o HubSpot). Solo inbound, sin llamadas en frío. Se aplica en el portal Greenhouse de la empresa.",
-   "alerta": "Pide más de 3 años de experiencia",
-   "publicada": "2026-10-26",
-   "link": "https://www.weremoto.com/job-posts/id-sales-development-representative-interdependence-2",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
-  },
-  {
-   "id": "weremoto-closer-haulla-outbound",
-   "tipo": "closer",
-   "titulo": "Representante outbound de ciclo completo (prospecta y cierra)",
-   "empresa": "Haulla (recolección de residuos para empresas en EE.UU.)",
-   "ubicacion": "Remoto desde casa",
-   "pago": "Base + comisión sin tope; los mejores ganan USD 2,000/mes. Entrenamiento pagado de 4 semanas (USD 400)",
-   "horario": "Lunes a viernes, 7am–3pm PST (8am–4pm hora de Ciudad de México)",
-   "idioma": "Inglés nivel nativo",
-   "requisitos": "Éxito comprobado en ventas outbound y manejo de objeciones. HubSpot es un plus",
-   "alerta": "",
-   "publicada": "2026-10-26",
-   "link": "https://www.weremoto.com/job-posts/id-outbound-sales-representative-haulla",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
-  },
-  {
-   "id": "weremoto-closer-product-forge-b2b",
-   "tipo": "closer",
-   "titulo": "Representante de ventas B2B por teléfono que cierra ventas (mercado EE.UU.)",
-   "empresa": "Product Forge (servicios digitales)",
-   "ubicacion": "Remoto · LATAM (no especifica países)",
-   "pago": "USD 800–1.000/mes de base + comisiones y bonos de retención",
-   "horario": "Tiempo completo, 40 h/semana en horario comercial de EE.UU.",
-   "idioma": "Inglés hablado excelente; español deseable",
-   "requisitos": "Experiencia en telemarketing o ventas outbound y comodidad con alto volumen de llamadas; haces las llamadas, manejas objeciones y cierras la primera compra. Se aplica enviando CV a careers@productforge.biz.",
-   "alerta": "Comisiones no detalladas; poca información pública de la empresa: verifícala antes de compartir datos.",
-   "publicada": "2026-10-26",
-   "link": "https://www.weremoto.com/job-posts/id-b2b-sales-representative-product-forge",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-27"
   }
  ]
 }
