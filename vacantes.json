@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-11",
- "actualizado_en": "2026-12-12T04:28:52Z",
+ "actualizado": "2026-12-12",
+ "actualizado_en": "2026-12-13T03:14:27Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-12T04:28:24Z",
-  "fin": "2026-12-12T04:28:52Z",
-  "nuevas": 1,
-  "setter": 1,
+  "inicio": "2026-12-13T03:13:39Z",
+  "fin": "2026-12-13T03:14:27Z",
+  "nuevas": 2,
+  "setter": 2,
   "closer": 0
  },
  "vacantes": [
+  {
+   "id": "weremoto-setter-pavago-cliente-de-ee-uu-de-prestamos-com",
+   "tipo": "setter",
+   "titulo": "Representante B2B de servicios financieros: prospecta por llamada y agenda consultas con directivos",
+   "empresa": "Pavago (cliente de EE.UU. de préstamos comerciales y financiamiento para empresas medianas; nombre no publicado)",
+   "ubicacion": "Remoto · México, Colombia, Brasil, Costa Rica y Argentina",
+   "pago": "No publicado",
+   "horario": "Tiempo completo, horario comercial del Este de EE.UU. (ET)",
+   "idioma": "Inglés avanzado (oral y escrito)",
+   "requisitos": "Experiencia comprobable en ventas B2B outbound o servicios financieros, con manejo de CRM (Salesforce u otro). Llamas y escribes a dueños, CEOs y CFOs, calificas sus necesidades de financiamiento y coordinas las reuniones con el equipo directivo. Se aplica por Workable (enlace en la página); el proceso incluye revisión, entrevista con el reclutador y entrevista con el cliente.",
+   "alerta": "Pago no publicado. Perfil con experiencia: exige conocimientos financieros y trato con ejecutivos de alto nivel.",
+   "publicada": "2026-12-11",
+   "link": "https://www.weremoto.com/job-posts/id-b2b-sales-representative---financial-services-pavago",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-12"
+  },
   {
    "id": "vacantes-remotas-ori-setter-gxa-ventas-de-servicios-de-ti-b2b",
    "tipo": "setter",
@@ -57,6 +73,22 @@
    "link": "https://www.weremoto.com/job-posts/id-contractor-acquisition-specialist-outbound-calls-mr-task",
    "fuente": "WeRemoto",
    "agregada": "2026-12-10"
+  },
+  {
+   "id": "weremoto-setter-remote-talent-latam-para-una-agencia-de",
+   "tipo": "setter",
+   "titulo": "Treatment Setter: llamadas a pacientes y agenda de consultas de implantes dentales",
+   "empresa": "Remote Talent LATAM (para una agencia de marketing dental de EE.UU. especializada en implantes de arcada completa)",
+   "ubicacion": "Remoto · LATAM (residencia obligatoria en Latinoamérica)",
+   "pago": "USD 1.500 mensuales + bonos por desempeño",
+   "horario": "Tiempo completo en horario PST, con disponibilidad hasta las 8:00 u 9:00 PM y fines de semana",
+   "idioma": "Inglés C1/C2 (CV en inglés)",
+   "requisitos": "Mínimo 2 años en atención al cliente o a pacientes, ventas o appointment setting, y haber manejado 200–400 llamadas salientes al día con metas de agendamiento. Calificas leads entrantes, das seguimiento y agendas consultas en clínicas dentales con GoHighLevel. Se aplica por Workable (enlace en la página).",
+   "alerta": "Volumen muy alto de llamadas (200–400 al día), horario PST con noches y fines de semana, y exige dos monitores y conexión por cable.",
+   "publicada": "2026-12-09",
+   "link": "https://www.weremoto.com/job-posts/id-treatment-setter-remote-talent-latam",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-12"
   },
   {
    "id": "freehire-torre-closer-salesrx-5d-scale-lab-llc-sistemas-de-ven",
@@ -1321,22 +1353,6 @@
    "link": "https://worklatam.com/jobs/785138334-outbound-calling-representative-u-s-healthcare-campaign-remote",
    "fuente": "workLATAM",
    "agregada": "2026-10-29"
-  },
-  {
-   "id": "remotive-closer-terraboost-media-publicidad-en-pantallas",
-   "tipo": "closer",
-   "titulo": "Closer B2B high ticket: vende espacios publicitarios en pantallas de bienestar de grandes retailers a dueños de negocios",
-   "empresa": "Terraboost Media (publicidad en pantallas dentro de cadenas de farmacias y supermercados de EE.UU.)",
-   "ubicacion": "Remoto · Worldwide (contratista independiente)",
-   "pago": "Hasta $1,500 por venta; contratistas top $20,000+ al mes (solo comisión)",
-   "horario": "Horario libre, lo defines tú",
-   "idioma": "Inglés (anuncio en inglés; hablas con dueños de negocios en EE.UU.)",
-   "requisitos": "Experiencia en ventas a comisión (solar, techos, control de plagas, HVAC, mejoras del hogar u otras) y comodidad hablando con dueños de negocios. Aplicas desde el botón de la página en Remotive (formulario ClearCompany); te capacitan en su proceso de venta y te apoyan en las reuniones.",
-   "alerta": "Solo comisión, sin sueldo base ni territorio. Pago por venta, sin ingreso garantizado; confirma por escrito que contratan desde tu país. Fecha aproximada: la página dice 'hace 1 semana'",
-   "publicada": "2026-10-27",
-   "link": "https://remotive.com/remote/jobs/sales/high-ticket-b2b-sales-contractor-6368998",
-   "fuente": "Remotive",
-   "agregada": "2026-11-03"
   }
  ]
 }
