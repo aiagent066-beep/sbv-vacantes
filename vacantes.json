@@ -1,13 +1,13 @@
 {
  "actualizado": "2026-12-16",
- "actualizado_en": "2026-12-16T05:12:19Z",
+ "actualizado_en": "2026-12-16T20:24:51Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-16T05:11:41Z",
-  "fin": "2026-12-16T05:12:19Z",
-  "nuevas": 2,
+  "inicio": "2026-12-16T20:24:24Z",
+  "fin": "2026-12-16T20:24:51Z",
+  "nuevas": 1,
   "setter": 0,
-  "closer": 2
+  "closer": 1
  },
  "vacantes": [
   {
@@ -73,6 +73,22 @@
    "link": "https://www.weremoto.com/job-posts/id-senior-account-executive-b2b-saas-confidencial",
    "fuente": "WeRemoto",
    "agregada": "2026-12-13"
+  },
+  {
+   "id": "remotive-closer-controla-sp-socio-de-ventas-de-ee-uu-par",
+   "tipo": "closer",
+   "titulo": "Closer high ticket de programa de certificación en terapias (leads inbound de EE.UU.)",
+   "empresa": "Controla-SP (socio de ventas de EE.UU. para colegios de terapia y conciencia; educación)",
+   "ubicacion": "Remoto · solo México, Colombia o Costa Rica",
+   "pago": "USD 2,000/mes base + USD 1,000–2,000/mes de bono por desempeño (OTE USD 3,000–4,000/mes)",
+   "horario": "Tiempo completo, lunes a viernes, horario comercial de EE.UU. (Eastern/Central)",
+   "idioma": "Inglés C2 (nativo o casi nativo, acento casi imperceptible)",
+   "requisitos": "3+ años en ventas, con al menos 1 año cerrando ofertas high ticket o consultivas (más de USD 1,000), ideal a clientes de EE.UU. Devuelves llamadas a leads inbound tibios (sin llamadas en frío) y cierras un programa de USD 2,500–3,000. Aplicas por Breezy con CV, 5 preguntas y una grabación de voz en inglés de 1–2 min; sin grabación no revisan la solicitud.",
+   "alerta": "Perfil exigente (inglés C2) y periodo de prueba de 60 días; solo residentes de México, Colombia o Costa Rica",
+   "publicada": "2026-12-11",
+   "link": "https://remotive.com/remote/jobs/sales/high-ticket-closer-6883070",
+   "fuente": "Remotive",
+   "agregada": "2026-12-16"
   },
   {
    "id": "weremoto-setter-pavago-cliente-de-ee-uu-de-prestamos-com",
