@@ -1,15 +1,47 @@
 {
- "actualizado": "2026-12-13",
- "actualizado_en": "2026-12-14T02:38:22Z",
+ "actualizado": "2026-12-16",
+ "actualizado_en": "2026-12-16T05:12:19Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-14T02:37:55Z",
-  "fin": "2026-12-14T02:38:22Z",
+  "inicio": "2026-12-16T05:11:41Z",
+  "fin": "2026-12-16T05:12:19Z",
   "nuevas": 2,
   "setter": 0,
   "closer": 2
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-mlt-business-consulting-consultoria-de-e",
+   "tipo": "closer",
+   "titulo": "Afiliado + setter + closer a comisión: consigues tus propios leads, conversas y cierras planes de consultoría",
+   "empresa": "MLT Business Consulting (consultoría de estrategia y digitalización para pequeñas empresas y emprendedores)",
+   "ubicacion": "Remoto · todo el mundo (se puede vender en español)",
+   "pago": "40% de comisión por venta: Plan Básico 247 € (ganas 98,80 €), Plan de Acción 497 € (198,80 €), Plan Intensivo 997 € (398,80 €)",
+   "horario": "No especificado (flexible; contacto solo por mensaje o correo, sin llamadas)",
+   "idioma": "Español",
+   "requisitos": "Haces los tres roles: buscas clientes, inicias las conversaciones y cierras con enlace de pago de Stripe. No hay leads, formación ni guiones. Se postula con el formulario de Tally del anuncio.",
+   "alerta": "Solo comisión, sin sueldo base; debes traer tus propios leads y no te dan formación. Comisión pagada 14 días después de la venta y sin pago si hay reembolso. No cobran cuotas ni inversión.",
+   "publicada": "2026-12-15",
+   "link": "https://www.weremoto.com/job-posts/id-afiliado-appointment-setter-closer-a-comision-remoto-todo-el-mundo-mlt-business-consulting",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-16"
+  },
+  {
+   "id": "weremoto-closer-haulla-servicio-de-recoleccion-de-residu",
+   "tipo": "closer",
+   "titulo": "Representante de ventas outbound: llamadas y correos a pequeñas empresas de EE.UU. para contratar recolección de residuos",
+   "empresa": "Haulla (servicio de recolección de residuos inteligente de Ecube Labs, EE.UU.)",
+   "ubicacion": "Remoto · WFH (huso horario Ciudad de México; no lista países)",
+   "pago": "Sueldo base + comisión sin límite de USD 200 por venta y bonos; los mejores ganan hasta USD 2,000/mes",
+   "horario": "Lunes a viernes, 8:00–16:00 hora de Ciudad de México (7–15 PST); tiempo completo",
+   "idioma": "Inglés nativo",
+   "requisitos": "Experiencia comprobada en ventas outbound y manejo de objeciones; construyes tu pipeline y cierras clientes nuevos. Se postula desde el enlace de Haulla; conviene usar HubSpot u otro CRM.",
+   "alerta": "El anuncio no dice qué países aceptan (solo menciona la hora de Ciudad de México): confirma elegibilidad antes de postular. Pide inglés nativo. Tiene 4 semanas de capacitación pagada.",
+   "publicada": "2026-12-14",
+   "link": "https://www.weremoto.com/job-posts/id-remote-sales-representative-haulla-4",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-16"
+  },
   {
    "id": "vacantes-remotas-ori-closer-media-removal-servicios-b2b-para-comprad",
    "tipo": "closer",
@@ -1241,38 +1273,6 @@
    "link": "https://remotive.com/remote/jobs/sales/spanish-bilingual-appointment-setter-6459007",
    "fuente": "Remotive",
    "agregada": "2026-11-08"
-  },
-  {
-   "id": "worklatam-setter-elevation-energy-solutions-energia-solar",
-   "tipo": "setter",
-   "titulo": "Cold caller outbound: califica propietarios y los transfiere en vivo a un closer (energía solar)",
-   "empresa": "Elevation Energy Solutions (energía solar y mejoras de eficiencia energética, EE.UU.)",
-   "ubicacion": "Remoto · México",
-   "pago": "$4,668.55 - $11,337.10 por semana (tal como aparece publicado)",
-   "horario": "Tiempo completo, lunes a sábado, horario del Pacífico de EE.UU. (PT); el turno se asigna al contratar",
-   "idioma": "Inglés B2+ (voz clara, acento neutro)",
-   "requisitos": "1+ año en llamadas en frío, telemarketing o live transfer; unas 250 marcaciones por turno desde una lista de leads. Debe contar con internet por cable de 20 Mbps+, headset y espacio tranquilo. Se aplica desde el botón Apply de la página de workLATAM.",
-   "alerta": "Rol de transferencia en vivo (no cierra la venta). Solo para residentes de México. Pago publicado poco creíble por semana: verifica el esquema real antes de aplicar. Incluye sábados.",
-   "publicada": "2026-10-29",
-   "link": "https://worklatam.com/jobs/785302983-transfer-agent",
-   "fuente": "workLATAM",
-   "agregada": "2026-10-30"
-  },
-  {
-   "id": "weremoto-setter-superside-enterprise-bdr",
-   "tipo": "setter",
-   "titulo": "BDR / SDR para cuentas enterprise (genera oportunidades para Account Executives)",
-   "empresa": "Superside (agencia creativa y diseño con IA)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "No publicado",
-   "horario": "No especificado (mercado EE.UU. y Canadá)",
-   "idioma": "Inglés excelente (hablado y escrito)",
-   "requisitos": "2–3 años de prospección outbound (llamadas, email, LinkedIn, video) con mercado EE.UU./Canadá; manejo de Salesforce, Apollo o Sales Navigator. Se aplica por el formulario de Lever enlazado desde la vacante.",
-   "alerta": "Perfil con experiencia; el anuncio dice contractor y full time a la vez, confírmalo en la entrevista",
-   "publicada": "2026-10-29",
-   "link": "https://www.weremoto.com/job-posts/id-enterprise-business-development-representative-superside",
-   "fuente": "WeRemoto",
-   "agregada": "2026-10-29"
   }
  ]
 }
