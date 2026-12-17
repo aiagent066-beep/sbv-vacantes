@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-16",
- "actualizado_en": "2026-12-16T20:24:51Z",
+ "actualizado": "2026-12-17",
+ "actualizado_en": "2026-12-17T17:19:43Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-16T20:24:24Z",
-  "fin": "2026-12-16T20:24:51Z",
-  "nuevas": 1,
-  "setter": 0,
+  "inicio": "2026-12-17T17:19:04Z",
+  "fin": "2026-12-17T17:19:43Z",
+  "nuevas": 3,
+  "setter": 2,
   "closer": 1
  },
  "vacantes": [
+  {
+   "id": "worklatam-setter-home-tech-restoration-techos-construccio",
+   "tipo": "setter",
+   "titulo": "Business Development: llamadas, correos y LinkedIn para agendar reuniones (restauración y techos)",
+   "empresa": "Home Tech Restoration (techos, construcción y restauración por seguros, Maryland/DC/Virginia/Pensilvania, EE.UU.)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "Base de USD 1,000–2,000 al mes según experiencia, más bonos por citas calificadas y comisiones",
+   "horario": "Lunes a viernes, horario del Este de EE.UU. (ET), tiempo completo",
+   "idioma": "Inglés avanzado (hablado y escrito)",
+   "requisitos": "Experiencia en ventas B2B, generación de leads o agendamiento de citas. Haces 50–80 llamadas diarias a administradores de propiedades, aseguradoras y contratistas para agendar reuniones por Zoom, teléfono o en persona (meta de 10–15 reuniones calificadas a la semana). Postulas con CV en inglés y un video de 60–90 s.",
+   "alerta": "Contacto directo por WhatsApp/teléfono personal en el anuncio: verifica la empresa antes de compartir datos",
+   "publicada": "2026-12-16",
+   "link": "https://worklatam.com/jobs/879125155-business-development",
+   "fuente": "workLATAM",
+   "agregada": "2026-12-17"
+  },
   {
    "id": "weremoto-closer-mlt-business-consulting-consultoria-de-e",
    "tipo": "closer",
@@ -25,6 +41,38 @@
    "link": "https://www.weremoto.com/job-posts/id-afiliado-appointment-setter-closer-a-comision-remoto-todo-el-mundo-mlt-business-consulting",
    "fuente": "WeRemoto",
    "agregada": "2026-12-16"
+  },
+  {
+   "id": "worklatam-closer-markless-clinic-markless-academy-clinica",
+   "tipo": "closer",
+   "titulo": "Representante de ventas medio tiempo: cierra inscripciones a una academia por teléfono y DMs",
+   "empresa": "Markless Clinic / Markless Academy (clínica estética con academia de formación, EE.UU.)",
+   "ubicacion": "Remoto · Publicada en workLATAM (para talento de LATAM)",
+   "pago": "USD 10 por hora",
+   "horario": "Medio tiempo: desde 2 horas al día, con posibilidad de crecer; no especifica días ni zona horaria",
+   "idioma": "Inglés fluido (el español suma, no es obligatorio)",
+   "requisitos": "Experiencia comprobada en ventas telefónicas salientes, con manejo de objeciones y cierre (atención al cliente sola no basta). Llamas a interesados y leads antiguos, calificas, cierras inscripciones y das seguimiento a DMs de Instagram/Facebook con Meta Business Suite y GoHighLevel. Envías tu CV destacando esa experiencia.",
+   "alerta": "Pago por hora bajo y pocas horas al inicio; el anuncio no aclara explícitamente que acepte todos los países de LATAM",
+   "publicada": "2026-12-14",
+   "link": "https://worklatam.com/jobs/873484920-part-time-sales-representative-|-academy-enrollment",
+   "fuente": "workLATAM",
+   "agregada": "2026-12-17"
+  },
+  {
+   "id": "weremoto-setter-noguess-herramienta-de-ia-para-tiendas-e",
+   "tipo": "setter",
+   "titulo": "Representante de ventas independiente: contacta tiendas online y reporta las interesadas (herramienta de IA)",
+   "empresa": "NoGuess (herramienta de IA para tiendas en línea que permite probar productos con una foto)",
+   "ubicacion": "Remoto · LATAM (español o portugués)",
+   "pago": "Solo comisión: 20% recurrente de por vida de la suscripción de cada tienda que traigas (sin sueldo fijo)",
+   "horario": "Flexible, sin horario fijo",
+   "idioma": "Español o portugués (el inglés suma)",
+   "requisitos": "Buena comunicación escrita; experiencia en ventas, prospección (SDR), e-commerce o marketing digital suma. Contactas tiendas por correo, LinkedIn, teléfono o redes y reportas solo las interesadas; la empresa se encarga de demo, instalación y soporte. Postulas por correo con tu país, experiencia y tipo de tiendas.",
+   "alerta": "Solo comisión, sin sueldo base; rol cercano a afiliado/generación de leads, no un setter clásico",
+   "publicada": "2026-12-14",
+   "link": "https://www.weremoto.com/job-posts/id-representante-de-ventas-remoto-20-de-comision-recurrente-de-por-vida-noguess",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-17"
   },
   {
    "id": "weremoto-closer-haulla-servicio-de-recoleccion-de-residu",
