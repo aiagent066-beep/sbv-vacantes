@@ -1,15 +1,63 @@
 {
- "actualizado": "2026-12-17",
- "actualizado_en": "2026-12-17T17:19:43Z",
+ "actualizado": "2026-12-18",
+ "actualizado_en": "2026-12-18T16:54:47Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-17T17:19:04Z",
-  "fin": "2026-12-17T17:19:43Z",
+  "inicio": "2026-12-18T16:54:02Z",
+  "fin": "2026-12-18T16:54:47Z",
   "nuevas": 3,
-  "setter": 2,
-  "closer": 1
+  "setter": 3,
+  "closer": 0
  },
  "vacantes": [
+  {
+   "id": "weremoto-setter-allect-agencia-de-crecimiento-organico-s",
+   "tipo": "setter",
+   "titulo": "BDE outbound: llamadas en frío a fundadores de software de EE.UU. para agendar reuniones",
+   "empresa": "Allect (agencia de crecimiento orgánico/SEO para empresas de software B2B)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "US$42,000–$48,000 de OTE anual proyectado (sueldo base + comisión)",
+   "horario": "Tiempo completo en horario laboral de EE.UU., todo el año (zona horaria no especificada)",
+   "idioma": "Inglés avanzado (llamadas con ejecutivos de EE.UU.)",
+   "requisitos": "Mínimo 2 años como SDR/BDR vendiendo software o servicios B2B, y haber agendado reuniones calificadas llamando en frío a directivos de EE.UU. Aplica por correo a hiring@careers.allect.ai con asunto \"BDE LATAM\", CV en inglés y video de 2 minutos si te preseleccionan.",
+   "alerta": "Perfil con experiencia (2+ años); proceso con video, entrevista y prueba de ventas en vivo",
+   "publicada": "2026-12-18",
+   "link": "https://www.weremoto.com/job-posts/id-business-development-executive-outbound-sdrbdr-us-market-allect",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-18"
+  },
+  {
+   "id": "weremoto-setter-savvital-servicios-de-delegacion-para-py",
+   "tipo": "setter",
+   "titulo": "Setter bilingüe de seguros: 100+ llamadas diarias a contratistas y agenda de citas",
+   "empresa": "Savvital (servicios de delegación para pymes; trabaja con agencia de seguros comerciales de EE.UU.)",
+   "ubicacion": "Remoto · Guatemala",
+   "pago": "No publicado (sueldo base competitivo + bonos por desempeño)",
+   "horario": "Tiempo completo, 9:00 a.m.–6:00 p.m. hora Central de EE.UU. (CT)",
+   "idioma": "Inglés y español fluidos",
+   "requisitos": "Mínimo 1 año en llamadas salientes de alto volumen o appointment setting, más experiencia en seguros comerciales y manejo de CRM. Llamas sobre todo en español a contratistas, agendas 1–3 citas diarias con agentes autorizados y aplicas por Breezy o por correo a recruitment@savvital.us.",
+   "alerta": "Solo para residentes en Guatemala; exige experiencia previa en seguros comerciales",
+   "publicada": "2026-12-17",
+   "link": "https://www.weremoto.com/job-posts/id-bilingual-sales-associate-savvital",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-18"
+  },
+  {
+   "id": "weremoto-setter-pavago-cliente-de-ee-uu-con-nombre-no-pu",
+   "tipo": "setter",
+   "titulo": "SDR outbound: llamadas en frío, correo y LinkedIn para agendar reuniones a Account Executives",
+   "empresa": "Pavago (cliente de EE.UU. con nombre no publicado; distinta de las vacantes SDR de Pavago ya registradas)",
+   "ubicacion": "Remoto · Brasil, Argentina, Perú, Chile y Ecuador",
+   "pago": "No publicado",
+   "horario": "Tiempo completo en horario laboral de EE.UU. (zona horaria no especificada)",
+   "idioma": "Inglés sólido oral y escrito",
+   "requisitos": "Mínimo 1 año como SDR, BDR o appointment setter con llamadas salientes de alto volumen y experiencia en CRM. Proceso de 5 etapas con video obligatorio en Spark Hire; se aplica desde Workable.",
+   "alerta": "Solo 5 países de LATAM; video asíncrono obligatorio en Spark Hire",
+   "publicada": "2026-12-17",
+   "link": "https://www.weremoto.com/job-posts/id-sales-development-representative-pavago-1",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-18"
+  },
   {
    "id": "worklatam-setter-home-tech-restoration-techos-construccio",
    "tipo": "setter",
@@ -1319,22 +1367,6 @@
    "alerta": "Solo candidatos en Guatemala; pago no publicado",
    "publicada": "2026-11-03",
    "link": "https://remotive.com/remote/jobs/sales/b2b-appointment-setter-6469449",
-   "fuente": "Remotive",
-   "agregada": "2026-11-08"
-  },
-  {
-   "id": "remotive-setter-crewbloom-cliente-robbins-instruments-in",
-   "tipo": "setter",
-   "titulo": "Setter bilingüe (español/inglés): llamadas salientes para agendar reuniones con ventas de instrumental médico",
-   "empresa": "CrewBloom (cliente: Robbins Instruments, instrumental quirúrgico y médico-estético)",
-   "ubicacion": "Remoto · solo Brasil",
-   "pago": "No publicado",
-   "horario": "No especificado",
-   "idioma": "Inglés avanzado + español",
-   "requisitos": "3 a 5 años o más en appointment setting, inside sales o telemarketing, con meta de unas 100 llamadas al día. Califica leads y agenda reuniones virtuales o presenciales para representantes de ventas externos; se valora experiencia en salud o dispositivos médicos. Se aplica desde Workable.",
-   "alerta": "Solo candidatos en Brasil; perfil con experiencia alta (3-5+ años); pago no publicado",
-   "publicada": "2026-11-02",
-   "link": "https://remotive.com/remote/jobs/sales/spanish-bilingual-appointment-setter-6459007",
    "fuente": "Remotive",
    "agregada": "2026-11-08"
   }
