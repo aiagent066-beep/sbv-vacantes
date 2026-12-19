@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-18",
- "actualizado_en": "2026-12-18T16:54:47Z",
+ "actualizado": "2026-12-19",
+ "actualizado_en": "2026-12-19T16:02:16Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-18T16:54:02Z",
-  "fin": "2026-12-18T16:54:47Z",
-  "nuevas": 3,
-  "setter": 3,
-  "closer": 0
+  "inicio": "2026-12-19T16:01:22Z",
+  "fin": "2026-12-19T16:02:16Z",
+  "nuevas": 2,
+  "setter": 1,
+  "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-setter-luudo-llc-software-a-medida-sitios-wordp",
+   "tipo": "setter",
+   "titulo": "SDR bilingüe: investiga prospectos, llama y agenda reuniones con el fundador (software y SEO)",
+   "empresa": "Luudo LLC (software a medida, sitios WordPress y SEO para negocios de EE.UU.)",
+   "ubicacion": "Remoto · Colombia, Argentina, México y Perú",
+   "pago": "US$8–$12 per hour",
+   "horario": "Lunes a viernes, 9 a.m.–5 p.m. hora del Este de EE.UU. (40 h/semana); inicio objetivo enero 2027",
+   "idioma": "Inglés y español fluidos (oral y escrito)",
+   "requisitos": "Armas tu propia lista de negocios de EE.UU., llamas y escribes correos en inglés y español, calificas necesidades/presupuesto y agendas reuniones para el fundador, que hace el cierre. Se prefieren 2+ años en ventas B2B (software, IT, marketing digital); se postula enviando CV, país de trabajo, disponibilidad en horario del Este y un ejemplo breve en inglés de una conversación de ventas a careers@luudo.org.",
+   "alerta": "Solo para Colombia, Argentina, México y Perú; el inicio está previsto para enero 2027",
+   "publicada": "2026-12-19",
+   "link": "https://www.weremoto.com/job-posts/id-bilingual-sales-development-representative-sdr-english-spanish-luudo-llc",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-19"
+  },
   {
    "id": "weremoto-setter-allect-agencia-de-crecimiento-organico-s",
    "tipo": "setter",
@@ -393,6 +409,22 @@
    "link": "https://www.vacantesremotas.com/vacantes/representante-de-desarrollo-de-ventas-para-norteamerica",
    "fuente": "Vacantes Remotas (publicada originalmente en Workable)",
    "agregada": "2026-12-07"
+  },
+  {
+   "id": "himalayas-closer-solvo-global-para-armaly-marketing-group",
+   "tipo": "closer",
+   "titulo": "Closer B2B remoto: cierra ventas de automatización con IA a leads inbound (sin llamadas en frío)",
+   "empresa": "Solvo Global, para Armaly Marketing Group (agencia B2B de automatización con IA para empresas de servicios de EE.UU.)",
+   "ubicacion": "Remoto · Colombia (solo residentes en Colombia)",
+   "pago": "Excelente Remuneracion + Comisiones (monto no publicado)",
+   "horario": "Lunes a viernes, 9:00 AM–5:00 PM EST; horas extra o fines de semana suman puntos",
+   "idioma": "Inglés B2+/C1",
+   "requisitos": "Haces llamadas de descubrimiento y de cierre con leads inbound ya interesados, negocias precio y registras todo en CRM (HubSpot/Salesforce). Piden 2+ años de ventas B2B (closer, AE o high-ticket) con historial de cumplir cuotas; se aplica desde la página de Himalayas.",
+   "alerta": "Solo Colombia; perfil con experiencia comprobada; sin monto de sueldo base publicado",
+   "publicada": "2026-12-05",
+   "link": "https://himalayas.app/companies/solvo-global/jobs/sales-closer-marketing-bilinguie-remote",
+   "fuente": "Himalayas",
+   "agregada": "2026-12-19"
   },
   {
    "id": "weremoto-closer-framesports-tecnologia-deportiva-y-anali",
@@ -1353,22 +1385,6 @@
    "link": "https://www.weremoto.com/job-posts/id-asesor-de-admisiones-y-cualificacion-de-leads-remoto---latam-editopia",
    "fuente": "WeRemoto",
    "agregada": "2026-11-04"
-  },
-  {
-   "id": "remotive-setter-huzzle-cliente-en-el-mercado-b2b-nombre",
-   "tipo": "setter",
-   "titulo": "Setter B2B: cold calling, email y LinkedIn para agendar reuniones con decisores",
-   "empresa": "Huzzle (cliente en el mercado B2B, nombre no publicado)",
-   "ubicacion": "Remoto · solo Guatemala",
-   "pago": "No publicado",
-   "horario": "No especificado",
-   "idioma": "Inglés fuerte (oral y escrito)",
-   "requisitos": "Se prefiere experiencia en appointment setting, telemarketing o desarrollo de ventas B2B, con CRM como HubSpot, Salesforce o Pipedrive. Agenda demos y llamadas de descubrimiento para Account Executives y trabaja con metas diarias y mensuales. Se aplica desde Workable.",
-   "alerta": "Solo candidatos en Guatemala; pago no publicado",
-   "publicada": "2026-11-03",
-   "link": "https://remotive.com/remote/jobs/sales/b2b-appointment-setter-6469449",
-   "fuente": "Remotive",
-   "agregada": "2026-11-08"
   }
  ]
 }
