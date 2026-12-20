@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-19",
- "actualizado_en": "2026-12-19T16:02:16Z",
+ "actualizado": "2026-12-20",
+ "actualizado_en": "2026-12-20T16:18:38Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-19T16:01:22Z",
-  "fin": "2026-12-19T16:02:16Z",
-  "nuevas": 2,
+  "inicio": "2026-12-20T16:17:33Z",
+  "fin": "2026-12-20T16:18:38Z",
+  "nuevas": 1,
   "setter": 1,
-  "closer": 1
+  "closer": 0
  },
  "vacantes": [
+  {
+   "id": "worklatam-com-setter-ttp-negocio-de-fotografia-y-video-de-bod",
+   "tipo": "setter",
+   "titulo": "Setter/SDR de leads cálidos entrantes (medio tiempo): agenda llamadas de venta para el closer",
+   "empresa": "TTP (negocio de fotografía y video de bodas, EE.UU.)",
+   "ubicacion": "Remoto · Colombia",
+   "pago": "USD 15/hora base + 3% de comisión sobre ventas cerradas de tus citas + bono de USD 1,000 al cumplir la meta (el portal muestra USD 1.4k–3.5k/mes)",
+   "horario": "Medio tiempo, zona horaria US Eastern; incluye tardes/noches y fines de semana según se necesite",
+   "idioma": "Inglés fluido, pronunciación clara (piden sin acento marcado)",
+   "requisitos": "Contactas por llamada y SMS a parejas que ya pidieron información, calificas y agendas llamadas en el calendario del closer (meta: 20 citas por semana). Piden 2+ años en ventas telefónicas B2C o appointment setting con clientes de EE.UU. y manejo de HubSpot. Aplicas desde el portal de worklatam.",
+   "alerta": "Solo para candidatos basados en Colombia; piden acento poco marcado y disponibilidad en fines de semana",
+   "publicada": "2026-12-19",
+   "link": "https://worklatam.com/jobs/886044390-sales-coordinator-appointment-setter-remote-part-time",
+   "fuente": "worklatam.com",
+   "agregada": "2026-12-20"
+  },
   {
    "id": "weremoto-setter-luudo-llc-software-a-medida-sitios-wordp",
    "tipo": "setter",
@@ -1337,54 +1353,6 @@
    "link": "https://remotive.com/remote/jobs/sales/appointment-setter-6509628",
    "fuente": "Remotive",
    "agregada": "2026-11-06"
-  },
-  {
-   "id": "weremoto-setter-v-outsourcing-business-group-outsourcing",
-   "tipo": "setter",
-   "titulo": "Appointment Setter / Especialista de ventas (medio tiempo)",
-   "empresa": "V-Outsourcing Business Group (outsourcing de negocios)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "No publicado",
-   "horario": "Medio tiempo, inicio inmediato; días y horas no especificados",
-   "idioma": "Inglés B2 o superior (hablado fluido)",
-   "requisitos": "Contactar prospectos por teléfono y mensajes escritos, dar seguimiento y agendar reuniones para el equipo de ventas. Se suma experiencia en ventas, prospección o servicio al cliente. Se aplica por correo a talent@v-outsourcing.com con CV en inglés, disponibilidad y una nota breve en inglés; el primer filtro es en inglés.",
-   "alerta": "Pago no publicado y postulación por correo: confirma la empresa antes de compartir datos personales",
-   "publicada": "2026-11-04",
-   "link": "https://www.weremoto.com/job-posts/id-appointment-setter-sales-specialist-english-required-v-outsourcing",
-   "fuente": "WeRemoto",
-   "agregada": "2026-11-05"
-  },
-  {
-   "id": "weremoto-closer-pavago-cliente-agencia-de-reclutamiento",
-   "tipo": "closer",
-   "titulo": "SDR outbound que también negocia y cierra acuerdos (staffing para salud)",
-   "empresa": "Pavago (cliente: agencia de reclutamiento para clínicas médicas y dentales de EE.UU.)",
-   "ubicacion": "Remoto · Costa Rica, Brasil, Colombia, Argentina, Nicaragua y Jamaica",
-   "pago": "No publicado",
-   "horario": "Tiempo completo, horario laboral de EE.UU. (zona horaria no especificada)",
-   "idioma": "Inglés y español fluidos (nivel profesional)",
-   "requisitos": "Llamadas en frío de alto volumen a clínicas, presentar el servicio de contratación, manejar objeciones y negociar tarifas y acuerdos con los dueños. Piden experiencia en ventas outbound o B2B (de preferencia staffing o salud) y manejo de CRM. Se aplica por Workable (proceso con evaluación de IA, reclutador y entrevista con el cliente).",
-   "alerta": "Rol híbrido: el título dice SDR pero también cierra acuerdos; no se menciona explícitamente agendar citas",
-   "publicada": "2026-11-04",
-   "link": "https://www.weremoto.com/job-posts/id-sales-development-representative-sdr---healthcare-staffing-pavago",
-   "fuente": "WeRemoto",
-   "agregada": "2026-11-05"
-  },
-  {
-   "id": "weremoto-setter-editopia-the-rose-holding-marketing-y-ca",
-   "tipo": "setter",
-   "titulo": "Setter de admisiones: califica leads entrantes y agenda citas con despachos de abogados",
-   "empresa": "Editopia / The Rose Holding (marketing y captación para despachos de abogados)",
-   "ubicacion": "Remoto · LATAM (preferencia Colombia, Venezuela, Perú)",
-   "pago": "400 USD al mes (fijo)",
-   "horario": "Jornada completa, horario flexible; guardia de seguimiento de 4 horas los domingos",
-   "idioma": "Español nativo (dicción y ortografía impecables); inglés no mencionado",
-   "requisitos": "1–2 años como appointment setter, SDR, atención al cliente de alto nivel o telemarketing, con CRM (ideal GoHighLevel). Trabaja leads que ya llegan por campañas: llama para calificarlos y agenda la reunión con el abogado. Se aplica enviando el CV en PDF desde la página.",
-   "alerta": "Pago fijo bajo (400 USD/mes) y sin comisión; hay que trabajar algunos domingos. Es una empresa con base en España, no de EE.UU.",
-   "publicada": "2026-11-04",
-   "link": "https://www.weremoto.com/job-posts/id-asesor-de-admisiones-y-cualificacion-de-leads-remoto---latam-editopia",
-   "fuente": "WeRemoto",
-   "agregada": "2026-11-04"
   }
  ]
 }
