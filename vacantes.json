@@ -1,15 +1,47 @@
 {
- "actualizado": "2026-12-20",
- "actualizado_en": "2026-12-20T16:18:38Z",
+ "actualizado": "2026-12-21",
+ "actualizado_en": "2026-12-21T20:25:29Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-20T16:17:33Z",
-  "fin": "2026-12-20T16:18:38Z",
-  "nuevas": 1,
-  "setter": 1,
-  "closer": 0
+  "inicio": "2026-12-21T20:24:48Z",
+  "fin": "2026-12-21T20:25:29Z",
+  "nuevas": 3,
+  "setter": 2,
+  "closer": 1
  },
  "vacantes": [
+  {
+   "id": "worklatam-setter-zen-iv-spa-terapia-iv-movil-y-bienestar",
+   "tipo": "setter",
+   "titulo": "Coordinador/a de pacientes: convierte consultas entrantes en citas de terapia IV y despacha enfermeras",
+   "empresa": "Zen IV Spa (terapia IV móvil y bienestar, Nueva York y Nueva Jersey, EE.UU.)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "$8 - $10 por hora (aprox. USD 1,213–1,387 al mes)",
+   "horario": "40 h/semana, 5 días; turnos asignados entre 7:30 AM y 11 PM hora del Este de EE.UU., incluidos fines de semana",
+   "idioma": "Inglés excelente (español es un plus)",
+   "requisitos": "Responder llamadas y mensajes de nuevos leads en menos de 60 segundos, convertirlos en citas confirmadas y dar seguimiento a quienes no completaron su reserva. Se aplica por worklatam con CV en inglés, video Loom de 60–90 s, prueba de velocidad de internet, prueba de mecanografía (40 WPM) y una grabación de voz con dos escenarios.",
+   "alerta": "Rol mixto: citas + despacho y atención al cliente; turnos rotativos con fines de semana; proceso de aplicación largo (empieza la postulación con la palabra BANANA)",
+   "publicada": "2026-12-21",
+   "link": "https://worklatam.com/jobs/891566029-patient-care-coordinator-dispatch-specialist-|-inbound-sales-customer-service",
+   "fuente": "workLATAM",
+   "agregada": "2026-12-21"
+  },
+  {
+   "id": "worklatam-closer-mmc-para-una-empresa-de-limpieza-residen",
+   "tipo": "closer",
+   "titulo": "Ventas y operaciones para empresa de limpieza: cotiza, da seguimiento y cierra reservas (inbound)",
+   "empresa": "MMC, para una empresa de limpieza residencial de EE.UU. (nombre no publicado; usa BookingKoala y GoHighLevel)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "$6 - $8 por hora + comisión por reservas cerradas",
+   "horario": "Tiempo completo, 40+ h/semana, horario comercial del Este de EE.UU., con algo de cobertura de fines de semana",
+   "idioma": "Inglés fluido (español es un plus)",
+   "requisitos": "Responder leads nuevos en minutos, armar la cotización, dar seguimiento y cerrar reservas, además de llevar la agenda diaria de limpiezas. Piden 2+ años como asistente virtual/coordinador, 1+ año apoyando una empresa de limpieza, experiencia en ventas y manejo de BookingKoala o GoHighLevel; se aplica con CV en PDF y video de 1–2 min.",
+   "alerta": "Rol mixto ventas + operaciones (no es closer puro); exige experiencia previa en limpieza; debe ser tu único trabajo de tiempo completo; pago por hora bajo",
+   "publicada": "2026-12-20",
+   "link": "https://worklatam.com/jobs/888643629-bilingual-sales-operations-va-english-spanish-us-residential-cleaning-company-bookingkoala-+-gohighlevel-full-time-long-term-experience-required",
+   "fuente": "workLATAM",
+   "agregada": "2026-12-21"
+  },
   {
    "id": "worklatam-com-setter-ttp-negocio-de-fotografia-y-video-de-bod",
    "tipo": "setter",
@@ -121,6 +153,22 @@
    "link": "https://www.weremoto.com/job-posts/id-afiliado-appointment-setter-closer-a-comision-remoto-todo-el-mundo-mlt-business-consulting",
    "fuente": "WeRemoto",
    "agregada": "2026-12-16"
+  },
+  {
+   "id": "remotive-setter-inside-out-hiring-cliente-de-ee-uu-de-pr",
+   "tipo": "setter",
+   "titulo": "Setter de citas de coaching: contacta leads cálidos y agenda consultas (50–60 llamadas diarias)",
+   "empresa": "Inside Out Hiring (cliente de EE.UU. de programas de coaching/transformación de 6 semanas)",
+   "ubicacion": "Remoto · LATAM (también África y Sudamérica)",
+   "pago": "$8 – $10 por hora + comisiones",
+   "horario": "Tiempo completo; horario/zona horaria no especificado",
+   "idioma": "Inglés fluido (experiencia con clientes de EE.UU.)",
+   "requisitos": "Contactar leads nuevos en menos de 5 minutos, hacer 50–60 llamadas salientes al día y agendar al menos 40 citas al mes para el equipo de ventas presencial. Se pide experiencia previa en setting/inside sales y manejo de GoHighLevel; se aplica desde Remotive.",
+   "alerta": "Fecha aproximada (la página dice 'hace 1 semana'); no publica horario; pago por hora bajo con comisiones",
+   "publicada": "2026-12-14",
+   "link": "https://remotive.com/remote/jobs/sales-business/appointment-setter-4188648",
+   "fuente": "Remotive",
+   "agregada": "2026-12-21"
   },
   {
    "id": "worklatam-closer-markless-clinic-markless-academy-clinica",
@@ -1305,54 +1353,6 @@
    "link": "https://www.weremoto.com/job-posts/id-outbound-sales-representative-b2b---industrial-market-intelligence-south",
    "fuente": "WeRemoto",
    "agregada": "2026-11-08"
-  },
-  {
-   "id": "remotive-setter-virtuestaff-cliente-proveedor-de-energia",
-   "tipo": "setter",
-   "titulo": "Setter de citas para empresa de energía solar residencial (llamadas, SMS y correo)",
-   "empresa": "VirtueStaff (cliente: proveedor de energía solar residencial en EE.UU.)",
-   "ubicacion": "Remoto · solo Ecuador",
-   "pago": "USD 12,000 - 18,000 por año",
-   "horario": "No especificado",
-   "idioma": "Inglés (comunicación verbal excelente)",
-   "requisitos": "Experiencia comprobada en llamadas salientes o agendamiento telefónico; se prefiere experiencia en solar o servicios para el hogar. Agenda presentaciones para consultores de ventas, confirma citas y reagenda las canceladas. Se aplica desde Workable.",
-   "alerta": "Solo para candidatos residentes en Ecuador; contrato por servicios (contractor)",
-   "publicada": "2026-11-05",
-   "link": "https://remotive.com/remote/jobs/sales/appointment-setter-6485828",
-   "fuente": "Remotive",
-   "agregada": "2026-11-08"
-  },
-  {
-   "id": "remotive-setter-pavago-cliente-empresa-de-servicios-para",
-   "tipo": "setter",
-   "titulo": "Setter de llamadas y mensajes en frío: agenda reuniones de ventas con abogados y otros profesionales en EE.UU.",
-   "empresa": "Pavago (cliente: empresa de servicios para abogados y profesionales en EE.UU.)",
-   "ubicacion": "Remoto · Argentina (solo residentes en Argentina)",
-   "pago": "No publicado",
-   "horario": "No especificado (tiempo completo)",
-   "idioma": "Inglés avanzado (comunicación oral y escrita fuerte)",
-   "requisitos": "2+ años agendando citas o en ventas outbound, con experiencia en campañas de llamadas a EE.UU. y manejo de CRM. Se aplica desde el enlace de Workable; el proceso es filtro con IA, entrevista con el cliente y oferta.",
-   "alerta": "Solo para residentes en Argentina; el sueldo no está publicado",
-   "publicada": "2026-11-05",
-   "link": "https://remotive.com/remote/jobs/sales/appointment-setter-6506387",
-   "fuente": "Remotive",
-   "agregada": "2026-11-06"
-  },
-  {
-   "id": "remotive-setter-llama-leads-agencia-de-generacion-de-cli",
-   "tipo": "setter",
-   "titulo": "Appointment Setter por chat (WhatsApp/Instagram) y teléfono: califica interesados y agenda citas o reservas",
-   "empresa": "Llama Leads (agencia de generación de clientes con anuncios y CRM)",
-   "ubicacion": "Remoto · Perú (solo residentes en Perú)",
-   "pago": "Sueldo base S/1,500 a S/1,800 mensuales + variable por resultados",
-   "horario": "Tiempo completo con horario base definido; turnos extra voluntarios y pagados (noches o fines de semana). Zona horaria no especificada",
-   "idioma": "Español (inglés avanzado deseable, no obligatorio)",
-   "requisitos": "Buena redacción y ortografía, facilidad para conversar y hacer preguntas, y seguridad para llamar. La experiencia en ventas, WhatsApp comercial o atención al cliente es deseable, no obligatoria. Se aplica desde el botón de la ficha en Remotive.",
-   "alerta": "Solo para Perú; el pago está en soles y el listado de Remotive lo muestra como '1500 per month'",
-   "publicada": "2026-11-05",
-   "link": "https://remotive.com/remote/jobs/sales/appointment-setter-6509628",
-   "fuente": "Remotive",
-   "agregada": "2026-11-06"
   }
  ]
 }
