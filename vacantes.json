@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-21",
- "actualizado_en": "2026-12-21T20:25:29Z",
+ "actualizado": "2026-12-22",
+ "actualizado_en": "2026-12-22T18:13:59Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-21T20:24:48Z",
-  "fin": "2026-12-21T20:25:29Z",
-  "nuevas": 3,
-  "setter": 2,
+  "inicio": "2026-12-22T18:13:25Z",
+  "fin": "2026-12-22T18:13:59Z",
+  "nuevas": 1,
+  "setter": 0,
   "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-surtio-catalogo-y-tienda-en-linea-para-c",
+   "tipo": "closer",
+   "titulo": "Ventas B2B por teléfono: demo y cierre de comercios (independiente, solo comisión)",
+   "empresa": "Surtio (catálogo y tienda en línea para comercios)",
+   "ubicacion": "Remoto · Solo Colombia",
+   "pago": "Comisión de $40.000 a $180.000 COP por cliente nuevo, más bono por permanencia; sin salario fijo",
+   "horario": "No especificado (horario libre; tú organizas tu tiempo)",
+   "idioma": "Español",
+   "requisitos": "Experiencia vendiendo por teléfono a negocios. Llamas a comercios con contactos que te da la empresa, presentas Surtio, haces una demo y acompañas el onboarding. Para aplicar escribe VENTAS por WhatsApp y cuenta qué vendías y a qué tipo de negocio; no piden documentos en el primer contacto.",
+   "alerta": "Solo comisión, sin sueldo base; colaboración independiente y tú cubres tus llamadas y datos; solo para residentes en Colombia; mercado colombiano, no de EE.UU.",
+   "publicada": "2026-12-21",
+   "link": "https://www.weremoto.com/job-posts/id-ventas-b2b-por-telefono-independiente-solo-por-comision-surtio",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-22"
+  },
   {
    "id": "worklatam-setter-zen-iv-spa-terapia-iv-movil-y-bienestar",
    "tipo": "setter",
@@ -1305,54 +1321,6 @@
    "link": "https://www.weremoto.com/job-posts/id-sales-executive-pavago",
    "fuente": "WeRemoto",
    "agregada": "2026-11-09"
-  },
-  {
-   "id": "weremoto-com-setter-canonical-software-de-codigo-abierto-ubu",
-   "tipo": "setter",
-   "titulo": "SDR de Canonical: gestiona consultas inbound y outbound, genera oportunidades y agenda reuniones con clientes",
-   "empresa": "Canonical (software de código abierto, Ubuntu)",
-   "ubicacion": "Remoto · Américas (Home based - Americas)",
-   "pago": "No publicado",
-   "horario": "No especificado",
-   "idioma": "Inglés (el proceso y la comunicación son en inglés; nivel no especificado)",
-   "requisitos": "Respondes consultas por correo, teléfono y chat, haces campañas outbound, investigas prospectos y coordinas reuniones con clientes para alimentar el pipeline. Se aplica en Greenhouse con un formulario largo de preguntas académicas y de liderazgo.",
-   "alerta": "Perfil exigente: piden notas académicas, hay que responder con palabras propias (sin IA) y se debe viajar a encuentros presenciales 4-6 veces al año",
-   "publicada": "2026-11-06",
-   "link": "https://www.weremoto.com/job-posts/id-sales-development-representative-canonical",
-   "fuente": "weremoto.com",
-   "agregada": "2026-11-10"
-  },
-  {
-   "id": "weremoto-com-closer-south-cliente-intermediario-de-transport",
-   "tipo": "closer",
-   "titulo": "Especialista de ventas y operaciones de carga: prospección en frío, cotizaciones y cierre de nuevos clientes",
-   "empresa": "South (cliente: intermediario de transporte de carga en EE.UU. con camiones Box Truck)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "No publicado (salario mensual competitivo)",
-   "horario": "Lunes a viernes, 8:00 AM a 5:00 PM EST",
-   "idioma": "Inglés avanzado (CV obligatorio en inglés)",
-   "requisitos": "Más de 2 años en freight brokerage o 3PL en EE.UU. y experiencia en cold calling y outbound. Haces llamadas en frío, abres rutas nuevas, preparas cotizaciones y coordinas envíos; se recomienda un video en Loom al postular.",
-   "alerta": "Rol mixto: 75% ventas y 25% operaciones de transporte; exige experiencia previa en logística",
-   "publicada": "2026-11-06",
-   "link": "https://www.weremoto.com/job-posts/id-freight-operations-sales-specialist-south",
-   "fuente": "weremoto.com",
-   "agregada": "2026-11-10"
-  },
-  {
-   "id": "weremoto-closer-south-cliente-empresa-de-ee-uu-de-inteli",
-   "tipo": "closer",
-   "titulo": "Representante de ventas B2B outbound: prospecta en frío y cierra suscripciones",
-   "empresa": "South (cliente: empresa de EE.UU. de inteligencia de mercado industrial)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "Pago mensual competitivo + incentivos por rendimiento sin límite de comisiones (monto no publicado)",
-   "horario": "Lunes a viernes, horario comercial EST",
-   "idioma": "Inglés fluido (oral y escrito); CV obligatorio en inglés",
-   "requisitos": "Más de 2 años en ventas B2B outbound con experiencia cerrando suscripciones o servicios y manejo de CRM (Pipedrive, HubSpot o Salesforce). Se aplica desde el botón de la vacante (Recruiterflow); se recomienda video en Loom.",
-   "alerta": "Rol de ciclo completo (prospecta y cierra); monto del pago no publicado; contrato como contratista independiente",
-   "publicada": "2026-11-06",
-   "link": "https://www.weremoto.com/job-posts/id-outbound-sales-representative-b2b---industrial-market-intelligence-south",
-   "fuente": "WeRemoto",
-   "agregada": "2026-11-08"
   }
  ]
 }
