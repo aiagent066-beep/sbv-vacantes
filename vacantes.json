@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-23",
- "actualizado_en": "2026-12-23T18:10:31Z",
+ "actualizado": "2026-12-24",
+ "actualizado_en": "2026-12-24T17:55:16Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-23T18:09:44Z",
-  "fin": "2026-12-23T18:10:31Z",
-  "nuevas": 4,
-  "setter": 1,
-  "closer": 3
+  "inicio": "2026-12-24T17:54:19Z",
+  "fin": "2026-12-24T17:55:16Z",
+  "nuevas": 1,
+  "setter": 0,
+  "closer": 1
  },
  "vacantes": [
   {
@@ -297,6 +297,22 @@
    "link": "https://www.weremoto.com/job-posts/id-remote-sales-representative-haulla-4",
    "fuente": "WeRemoto",
    "agregada": "2026-12-16"
+  },
+  {
+   "id": "remotive-closer-limitless-agency-para-una-agencia-de-mar",
+   "tipo": "closer",
+   "titulo": "Closer high ticket de ciclo completo: servicios de marketing para profesionales hipotecarios (leads inbound)",
+   "empresa": "Limitless Agency, para una agencia de marketing digital de EE.UU. (clientes del sector hipotecario Non-QM)",
+   "ubicacion": "Remoto · LATAM (Colombia y otros países de LATAM)",
+   "pago": "Base mensual de USD 1,000–1,500 más 12–15% de comisión sobre el efectivo inicial cobrado (Remotive lo muestra como USD 40,000–60,000/año)",
+   "horario": "Lunes a viernes, horario comercial de EE.UU. (Este)",
+   "idioma": "Inglés fluido (profesional, para hablar con dueños de negocio de EE.UU.)",
+   "requisitos": "Piden 3+ años de ventas, idealmente cierre B2B high ticket con resultados medibles, y uso de CRM (se valora GoHighLevel). Los leads vienen de publicidad pagada, sin prospección en frío: tú los contactas, calificas, agendas, haces el descubrimiento y cierras. Se aplica desde el botón de Workable en la página de Remotive.",
+   "alerta": "Perfil con experiencia (3+ años); contratista independiente. Fecha aproximada: Workable la marca como publicada hace 11 días y Remotive como detectada hace unas 2 semanas.",
+   "publicada": "2026-12-13",
+   "link": "https://remotive.com/remote/jobs/sales/high-ticket-sales-closer-6871048",
+   "fuente": "Remotive",
+   "agregada": "2026-12-24"
   },
   {
    "id": "vacantes-remotas-ori-closer-media-removal-servicios-b2b-para-comprad",
