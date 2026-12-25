@@ -1,15 +1,47 @@
 {
- "actualizado": "2026-12-24",
- "actualizado_en": "2026-12-24T17:55:16Z",
+ "actualizado": "2026-12-25",
+ "actualizado_en": "2026-12-25T17:55:36Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-24T17:54:19Z",
-  "fin": "2026-12-24T17:55:16Z",
-  "nuevas": 1,
-  "setter": 0,
+  "inicio": "2026-12-25T17:54:47Z",
+  "fin": "2026-12-25T17:55:36Z",
+  "nuevas": 2,
+  "setter": 1,
   "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-melanvi-desarrollo-web-y-comercio-digita",
+   "tipo": "closer",
+   "titulo": "Vendedor/a freelance a comisión: prospecta negocios locales de LATAM y los lleva hasta el cierre",
+   "empresa": "Melanvi (desarrollo web y comercio digital, sede en España)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "Comisión sin tope pagada en USD; sin sueldo fijo",
+   "horario": "Flexible (tú organizas tu día); no especificado",
+   "idioma": "Español nativo + inglés conversacional",
+   "requisitos": "Vivir en Latinoamérica, tener experiencia en ventas, atención al cliente o desarrollo de negocios y soltura para hablar con dueños por teléfono, nota de voz y videollamada. Se envía el CV por correo a careers@melanvi.com y luego una nota de voz de 1 minuto en español.",
+   "alerta": "Solo comisión, sin sueldo base. Vende a negocios locales de LATAM, no a clientes de EE.UU. Contrato freelance.",
+   "publicada": "2026-12-25",
+   "link": "https://www.weremoto.com/job-posts/id-especialista-en-ventas-remoto-latinoamerica-melanvi",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-25"
+  },
+  {
+   "id": "weremoto-setter-de-titta-motion-studio-agencia-de-edicio",
+   "tipo": "setter",
+   "titulo": "Vendedor/a remoto/a por mensajes (Facebook/Instagram): contacta prospectos de edición de video y cierra con apoyo del equipo",
+   "empresa": "De Titta Motion Studio (agencia de edición de video)",
+   "ubicacion": "Remoto · LATAM",
+   "pago": "20% de comisión recurrente cada mes por cada cliente (ej. plan de US$150/mes = US$30/mes); sin sueldo fijo",
+   "horario": "Flexible; no especificado (pagos dos veces al mes)",
+   "idioma": "Español (no se especifica nivel de inglés)",
+   "requisitos": "Buscas por tu cuenta en Facebook e Instagram a quienes necesitan editor de video y envías mensajes guiados por la app; cuando responden, el equipo ayuda a cerrar. No requiere experiencia; hace falta celular, internet y cuenta de Facebook o Instagram. Se aplica creando una cuenta en el enlace del aviso.",
+   "alerta": "Solo comisión, sin sueldo base; tú consigues tus propios leads. Verifica la empresa y el enlace de registro antes de compartir datos.",
+   "publicada": "2026-12-24",
+   "link": "https://www.weremoto.com/job-posts/id-vendedora-remotoa-20-de-comision-cada-mes-sin-experiencia-de-titta-motion-studio",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-25"
+  },
   {
    "id": "weremoto-closer-merge-screens-e-commerce-dtc-de-pantalla",
    "tipo": "closer",
@@ -1369,38 +1401,6 @@
    "link": "https://remotive.com/remote/jobs/sales/enterprise-sales-closer-6560714",
    "fuente": "Remotive",
    "agregada": "2026-11-13"
-  },
-  {
-   "id": "worklatam-com-closer-elevated-investment-group-inversion-inmo",
-   "tipo": "closer",
-   "titulo": "Representante de adquisiciones: llama a herederos y dueños de propiedades y los guía hasta firmar la oferta",
-   "empresa": "Elevated Investment Group (inversión inmobiliaria en Carolina del Norte y del Sur, EE.UU.)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "$200 - $5k / week",
-   "horario": "No especificado",
-   "idioma": "Inglés fluido y natural",
-   "requisitos": "Llamas y escribes por SMS a propietarios y herederos de casas heredadas o en problemas, con leads ya investigados por el equipo interno, y llevas la conversación hasta el acuerdo firmado, con seguimiento en GoHighLevel. Se aplica desde el botón Easy Apply de workLATAM.",
-   "alerta": "Rango de pago muy amplio (probablemente comisión): confirma la estructura de pago antes de aceptar",
-   "publicada": "2026-11-09",
-   "link": "https://worklatam.com/jobs/801270862-remote-acquisition-representative",
-   "fuente": "worklatam.com",
-   "agregada": "2026-11-10"
-  },
-  {
-   "id": "weremoto-closer-pavago-cliente-en-norteamerica-prioriza",
-   "tipo": "closer",
-   "titulo": "Ejecutivo de ventas de ciclo completo: prospecta, hace reuniones de descubrimiento y cierra (servicios para el hogar/techos, Norteamérica)",
-   "empresa": "Pavago (cliente en Norteamérica, prioriza servicios para el hogar, construcción y techado)",
-   "ubicacion": "Remoto · México, Honduras, Panamá, El Salvador, Costa Rica y Jamaica",
-   "pago": "No publicado",
-   "horario": "Tiempo completo, horario comercial estándar de Norteamérica (zona horaria no especificada)",
-   "idioma": "Inglés sólido (oral y escrito)",
-   "requisitos": "Experiencia comprobada cerrando ventas con metas cumplidas, manejo de CRM y capacidad de llevar todo el ciclo, desde la llamada en frío hasta la firma. Se postula por Workable de Pavago; el proceso es filtro con IA, entrevista con el cliente y oferta.",
-   "alerta": "Solo aceptan los países listados y piden residir en Norteamérica/Centroamérica; no incluye Colombia, Argentina ni Perú. Sueldo no publicado",
-   "publicada": "2026-11-09",
-   "link": "https://www.weremoto.com/job-posts/id-sales-executive-pavago",
-   "fuente": "WeRemoto",
-   "agregada": "2026-11-09"
   }
  ]
 }
