@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-25",
- "actualizado_en": "2026-12-25T17:55:36Z",
+ "actualizado": "2026-12-26",
+ "actualizado_en": "2026-12-26T16:57:50Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-25T17:54:47Z",
-  "fin": "2026-12-25T17:55:36Z",
-  "nuevas": 2,
-  "setter": 1,
+  "inicio": "2026-12-26T16:57:21Z",
+  "fin": "2026-12-26T16:57:50Z",
+  "nuevas": 1,
+  "setter": 0,
   "closer": 1
  },
  "vacantes": [
+  {
+   "id": "weremoto-closer-turia-agency-agencia-digital-de-valencia",
+   "tipo": "closer",
+   "titulo": "Closer a comisión de webs, automatización y servicios digitales para negocios de España y LATAM",
+   "empresa": "Turia Agency (agencia digital de Valencia, España: webs a medida, automatización, Instagram y optimización)",
+   "ubicacion": "Remoto · LATAM y España",
+   "pago": "100 % a comisión por venta cobrada: 60, 110 o 170 € con negocios de España (hasta 230 €) y 50, 80 o 120 € con negocios de Latinoamérica, más 10 €/mes hasta 12 meses por cada cliente con asistente. Pago en euros del 1 al 5 de cada mes",
+   "horario": "No especificado (horario flexible, tú eliges el canal)",
+   "idioma": "Español (buen español escrito)",
+   "requisitos": "Experiencia real en ventas y buen español escrito. Para entrar respondes por escrito tres preguntas de venta en el formulario del anuncio; cada negocio de tu lista llega con una propuesta de diseño preparada, y el diseño, la entrega y el soporte los lleva la agencia.",
+   "alerta": "Solo comisión, sin sueldo base. Vende a negocios de España y LATAM (no a clientes de EE.UU.). Piden experiencia previa en ventas",
+   "publicada": "2026-12-25",
+   "link": "https://www.weremoto.com/job-posts/id-closer-con-experiencia-webs-y-automatizacion-100-a-comision-turia-agency",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-26"
+  },
   {
    "id": "weremoto-closer-melanvi-desarrollo-web-y-comercio-digita",
    "tipo": "closer",
@@ -1383,22 +1399,6 @@
    "alerta": "Pago inusualmente alto para un setter: verifica la empresa y las condiciones antes de compartir datos",
    "publicada": "2026-11-11",
    "link": "https://remotive.com/remote/jobs/sales/b2b-saas-sales-outreach-specialist-6540214",
-   "fuente": "Remotive",
-   "agregada": "2026-11-13"
-  },
-  {
-   "id": "remotive-closer-sales-match-para-cloud-mammoth-consultor",
-   "tipo": "closer",
-   "titulo": "Closer empresarial de servicios Salesforce: cierra acuerdos grandes con directivos (C-level)",
-   "empresa": "Sales Match (para Cloud Mammoth, consultoría e implementación de Salesforce)",
-   "ubicacion": "Remoto · Worldwide (incluye LATAM)",
-   "pago": "USD 130,000 – 200,000 por año (la descripción indica puesto a comisión)",
-   "horario": "No especificado",
-   "idioma": "Inglés (nivel avanzado, no especificado)",
-   "requisitos": "Experiencia cerrando acuerdos de USD 75K+ en SaaS, CRM o servicios profesionales. Lidera llamadas de descubrimiento con CIO/CTO/CEO y trabaja junto a ejecutivos de Salesforce. Se aplica por el enlace de Recruiterflow.",
-   "alerta": "Perfil senior; la descripción habla de un puesto 100% comisión pese al rango salarial publicado",
-   "publicada": "2026-11-10",
-   "link": "https://remotive.com/remote/jobs/sales/enterprise-sales-closer-6560714",
    "fuente": "Remotive",
    "agregada": "2026-11-13"
   }
