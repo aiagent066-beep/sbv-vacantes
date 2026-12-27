@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-26",
- "actualizado_en": "2026-12-26T16:57:50Z",
+ "actualizado": "2026-12-27",
+ "actualizado_en": "2026-12-27T17:29:53Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-26T16:57:21Z",
-  "fin": "2026-12-26T16:57:50Z",
+  "inicio": "2026-12-27T17:29:17Z",
+  "fin": "2026-12-27T17:29:53Z",
   "nuevas": 1,
-  "setter": 0,
-  "closer": 1
+  "setter": 1,
+  "closer": 0
  },
  "vacantes": [
+  {
+   "id": "weremoto-setter-jhb-compra-de-casas-con-problemas-de-her",
+   "tipo": "setter",
+   "titulo": "Llamador de casas heredadas: contacta familias y agenda visita con el comprador",
+   "empresa": "JHB (compra de casas con problemas de herencia/impuestos en Massachusetts y New Hampshire, EE.UU.)",
+   "ubicacion": "Remoto · LATAM y Caribe",
+   "pago": "$6 a $8 por hora (40 h/semana) + bono de $2,000 por cada trato que cierre",
+   "horario": "Lunes a viernes, 11:00 a 19:00 hora del Este de EE.UU. (ET), tiempo completo",
+   "idioma": "Inglés fluido y natural (español es un plus)",
+   "requisitos": "Mínimo 1 año en ventas telefónicas, appointment setting o llamadas inmobiliarias; llamas a familiares de casos ya investigados, explicas la ayuda y agendas la cita. Se aplica por correo con una grabación de voz de máx. 90 segundos y respuesta a un caso práctico; luego videollamada de 45 min con prueba de lectura y llamada de práctica. Incluye capacitación pagada.",
+   "alerta": "Pago por hora bajo; el bono de $2,000 depende de cierres que pueden tardar meses (meta ~4 al año, no garantizado). Sin grabación de voz no revisan la solicitud.",
+   "publicada": "2026-12-26",
+   "link": "https://www.weremoto.com/job-posts/id-real-estate-caller-inherited-homes-6-8hour-2000-per-closed-deal-jhb",
+   "fuente": "WeRemoto",
+   "agregada": "2026-12-27"
+  },
   {
    "id": "weremoto-closer-turia-agency-agencia-digital-de-valencia",
    "tipo": "closer",
@@ -1369,38 +1385,6 @@
    "link": "https://www.weremoto.com/job-posts/id-cold-caller-part-time-south",
    "fuente": "WeRemoto",
    "agregada": "2026-11-12"
-  },
-  {
-   "id": "publipega-closer-offer-now-llc-inversion-inmobiliaria-en",
-   "tipo": "closer",
-   "titulo": "Gerente de adquisiciones inmobiliarias: negocia con propietarios de EE.UU. y cierra contratos de compra",
-   "empresa": "Offer Now LLC (inversión inmobiliaria en EE.UU.)",
-   "ubicacion": "Remoto · México y Sudamérica (abierto a cualquier país)",
-   "pago": "Solo comisiones: 20%, 22.5% o 25% según el nivel mensual, sin sueldo base",
-   "horario": "40 h/semana; eliges tu horario entre martes y sábado, 8:30–18:30 hora Central de EE.UU.",
-   "idioma": "Inglés avanzado (español valorado)",
-   "requisitos": "Hablar con propietarios en inglés, evaluar propiedades, hacer ofertas y llevar la negociación hasta la firma. Dan contactos, guiones y capacitación; se postula en el portal de la empresa con ejercicio escrito y grabación de voz en inglés.",
-   "alerta": "Solo comisión, sin sueldo base",
-   "publicada": "2026-11-11",
-   "link": "https://www.publipega.com/empleos/gerente-de-adquisiciones-inmobiliarias-remoto-ingles-avanzado/",
-   "fuente": "PubliPega",
-   "agregada": "2026-11-19"
-  },
-  {
-   "id": "remotive-setter-gramly-software-de-ia-para-estrategia-de",
-   "tipo": "setter",
-   "titulo": "Cold caller y appointment setter B2B para SaaS (agenda citas calificadas)",
-   "empresa": "Gramly (software de IA para estrategia de contenido en Instagram, Alemania)",
-   "ubicacion": "Remoto · Worldwide (incluye LATAM)",
-   "pago": "USD 5,000 – 10,000 por mes",
-   "horario": "40 horas semanales; horario flexible (zona horaria no especificada)",
-   "idioma": "Inglés (no especificado el nivel)",
-   "requisitos": "Experiencia en televentas, prospección B2B saliente o appointment setting, de preferencia en software. Debe contactar empresas, presentar la plataforma y llenar la agenda con citas calificadas (meta: pipeline estable al tercer mes). Se aplica desde Remotive.",
-   "alerta": "Pago inusualmente alto para un setter: verifica la empresa y las condiciones antes de compartir datos",
-   "publicada": "2026-11-11",
-   "link": "https://remotive.com/remote/jobs/sales/b2b-saas-sales-outreach-specialist-6540214",
-   "fuente": "Remotive",
-   "agregada": "2026-11-13"
   }
  ]
 }
