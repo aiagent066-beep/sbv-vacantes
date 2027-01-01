@@ -1,15 +1,31 @@
 {
- "actualizado": "2026-12-31",
- "actualizado_en": "2026-12-31T18:58:58Z",
+ "actualizado": "2027-01-01",
+ "actualizado_en": "2027-01-01T18:59:41Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2026-12-31T18:58:18Z",
-  "fin": "2026-12-31T18:58:58Z",
-  "nuevas": 2,
+  "inicio": "2027-01-01T18:59:21Z",
+  "fin": "2027-01-01T18:59:41Z",
+  "nuevas": 1,
   "setter": 1,
-  "closer": 1
+  "closer": 0
  },
  "vacantes": [
+  {
+   "id": "weremoto-setter-elevate-teams-conecta-agencias-de-seguro",
+   "tipo": "setter",
+   "titulo": "SDR outbound: llamadas en frío a agencias de seguros de EE.UU. para agendar reuniones con el closer",
+   "empresa": "Elevate Teams (conecta agencias de seguros independientes de EE.UU. con profesionales bilingües de LATAM)",
+   "ubicacion": "Remoto · LATAM (debes residir en Latinoamérica)",
+   "pago": "$10-15 USD/hora base, más comisión sin tope por cada reunión que se concreta",
+   "horario": "Tiempo completo, horario de la Costa Este de EE.UU. (ET); no se especifican días exactos",
+   "idioma": "Inglés C1 o superior, acento casi neutro (incluye entrevista telefónica en vivo)",
+   "requisitos": "1-2 años de experiencia en llamadas en frío, outbound o agendamiento de citas (mejor si con clientes de EE.UU.). Harás 60-80 llamadas diarias más correos y LinkedIn para agendar reuniones, y registrarás todo en Zoho CRM. Se aplica desde el botón de la vacante en WeRemoto.",
+   "alerta": "Alto volumen de llamadas en frío; no sirve si buscas un puesto inbound o de atención al cliente",
+   "publicada": "2026-12-31",
+   "link": "https://www.weremoto.com/job-posts/id-sales-development-representative-sdr---remote---latam-elevate-teams",
+   "fuente": "WeRemoto",
+   "agregada": "2027-01-01"
+  },
   {
    "id": "worklatam-setter-allstar-terminals-terminales-de-pago-y-h",
    "tipo": "setter",
@@ -1321,22 +1337,6 @@
    "link": "https://www.vacantesremotas.com/vacantes/ejecutivo-de-desarrollo-de-ventas-b2b-en-hr-tech",
    "fuente": "Vacantes Remotas (origen: GetOnBoard)",
    "agregada": "2026-11-17"
-  },
-  {
-   "id": "vacantes-remotas-ori-closer-interfell-plataforma-saas-para-asegurado",
-   "tipo": "closer",
-   "titulo": "Ejecutivo de ventas SaaS B2B: prospecta en frío, hace demos y cierra contratos recurrentes",
-   "empresa": "Interfell (plataforma SaaS para aseguradoras)",
-   "ubicacion": "Remoto · LATAM",
-   "pago": "USD 1.100 – 1.500 al mes (contractor independiente)",
-   "horario": "Lunes a viernes, 9:00–18:00 hora de México",
-   "idioma": "Español fluido (el anuncio no pide inglés)",
-   "requisitos": "Más de 3 años en ventas consultivas B2B y experiencia vendiendo software (SaaS, CRM, ERP) en todo el ciclo: llamada en frío, demo, negociación y cierre. Para aplicar hay que entrar o crear cuenta gratis en Vacantes Remotas y usar el enlace de la vacante (publicada originalmente en GetOnBoard).",
-   "alerta": "Perfil con experiencia (3+ años); contratista sin prestaciones",
-   "publicada": "2026-11-16",
-   "link": "https://www.vacantesremotas.com/vacantes/ejecutivo-de-desarrollo-de-negocios-saas-para-el-sector-asegurador",
-   "fuente": "Vacantes Remotas (origen: GetOnBoard)",
-   "agregada": "2026-11-16"
   }
  ]
 }
