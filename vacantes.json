@@ -1,12 +1,12 @@
 {
- "actualizado": "2027-01-01",
- "actualizado_en": "2027-01-01T18:59:41Z",
+ "actualizado": "2027-01-02",
+ "actualizado_en": "2027-01-02T17:31:46Z",
  "ultima_busqueda": {
   "origen": "programada",
-  "inicio": "2027-01-01T18:59:21Z",
-  "fin": "2027-01-01T18:59:41Z",
-  "nuevas": 1,
-  "setter": 1,
+  "inicio": "2027-01-02T17:31:09Z",
+  "fin": "2027-01-02T17:31:46Z",
+  "nuevas": 0,
+  "setter": 0,
   "closer": 0
  },
  "vacantes": [
@@ -1321,22 +1321,6 @@
    "link": "https://remotive.com/remote/jobs/sales/appointment-setter-6628581",
    "fuente": "Remotive",
    "agregada": "2026-11-18"
-  },
-  {
-   "id": "vacantes-remotas-ori-setter-rankmi-hr-tech-software-de-gestion-de-pe",
-   "tipo": "setter",
-   "titulo": "SDR B2B: califica leads inbound, hace llamadas en frío y agenda reuniones para ventas",
-   "empresa": "Rankmi (HR Tech / software de gestión de personas)",
-   "ubicacion": "Remoto · Colombia",
-   "pago": "No publicado",
-   "horario": "No especificado (horario flexible según la vacante; metas semanales y mensuales de reuniones)",
-   "idioma": "Español (inglés no mencionado)",
-   "requisitos": "Mínimo 1 año vendiendo servicios B2B, 1 año en bases de datos de prospectos y experiencia con CRM desde 2 años. Se aplica con cuenta gratuita en Vacantes Remotas, que lleva a la oferta original de GetOnBoard.",
-   "alerta": "Solo para residentes en Colombia; sueldo no publicado; empresa no estadounidense",
-   "publicada": "2026-11-17",
-   "link": "https://www.vacantesremotas.com/vacantes/ejecutivo-de-desarrollo-de-ventas-b2b-en-hr-tech",
-   "fuente": "Vacantes Remotas (origen: GetOnBoard)",
-   "agregada": "2026-11-17"
   }
  ]
 }
